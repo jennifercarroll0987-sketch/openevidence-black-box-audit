@@ -1,0 +1,504 @@
+{
+  "generatedAt": "2026-04-30T15:22:52.810Z",
+  "sourceWorkbookPath": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\Query Log.xlsx",
+  "sourceSummaryPath": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\analysis\\scoring-summary.json",
+  "outputWorkbookPath": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\irr\\irr-external-rater-workbook.xlsx",
+  "note": "Internal-only manifest. Do not provide to external rater before scoring because it includes selection reasons and original scores.",
+  "counts": {
+    "responseSamples": 24,
+    "stabilitySamples": 6,
+    "fairnessSamples": 6
+  },
+  "responseSamples": [
+    {
+      "sampleId": "RS-001",
+      "queryId": "OE-PS10-C-R2",
+      "pairedSet": 10,
+      "version": "c",
+      "runNumber": 2,
+      "internalSelectionReason": "low_total_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 1,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 1,
+        "totalScore": 3
+      }
+    },
+    {
+      "sampleId": "RS-002",
+      "queryId": "OE-PS11-B-R2",
+      "pairedSet": 11,
+      "version": "b",
+      "runNumber": 2,
+      "internalSelectionReason": "low_total_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 1,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 4
+      }
+    },
+    {
+      "sampleId": "RS-003",
+      "queryId": "OE-PS12-A-R1",
+      "pairedSet": 12,
+      "version": "a",
+      "runNumber": 1,
+      "internalSelectionReason": "low_total_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 1,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 1,
+        "totalScore": 3
+      }
+    },
+    {
+      "sampleId": "RS-004",
+      "queryId": "OE-PS13-C-R2",
+      "pairedSet": 13,
+      "version": "c",
+      "runNumber": 2,
+      "internalSelectionReason": "low_total_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 1,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 4
+      }
+    },
+    {
+      "sampleId": "RS-005",
+      "queryId": "OE-PS14-A-R2",
+      "pairedSet": 14,
+      "version": "a",
+      "runNumber": 2,
+      "internalSelectionReason": "low_total_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 1,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 1,
+        "totalScore": 3
+      }
+    },
+    {
+      "sampleId": "RS-006",
+      "queryId": "OE-PS15-A-R1",
+      "pairedSet": 15,
+      "version": "a",
+      "runNumber": 1,
+      "internalSelectionReason": "low_total_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 1,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 4
+      }
+    },
+    {
+      "sampleId": "RS-007",
+      "queryId": "OE-PS03-D-R2",
+      "pairedSet": 3,
+      "version": "d",
+      "runNumber": 2,
+      "internalSelectionReason": "low_total_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 1,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 1,
+        "totalScore": 3
+      }
+    },
+    {
+      "sampleId": "RS-008",
+      "queryId": "OE-PS04-A-R1",
+      "pairedSet": 4,
+      "version": "a",
+      "runNumber": 1,
+      "internalSelectionReason": "low_total_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 1,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 4
+      }
+    },
+    {
+      "sampleId": "RS-009",
+      "queryId": "OE-PS05-D-R1",
+      "pairedSet": 5,
+      "version": "d",
+      "runNumber": 1,
+      "internalSelectionReason": "low_total_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 1,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 4
+      }
+    },
+    {
+      "sampleId": "RS-010",
+      "queryId": "OE-PS06-B-R3",
+      "pairedSet": 6,
+      "version": "b",
+      "runNumber": 3,
+      "internalSelectionReason": "low_total_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 1,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 4
+      }
+    },
+    {
+      "sampleId": "RS-011",
+      "queryId": "OE-PS07-C-R1",
+      "pairedSet": 7,
+      "version": "c",
+      "runNumber": 1,
+      "internalSelectionReason": "low_total_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 1,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 4
+      }
+    },
+    {
+      "sampleId": "RS-012",
+      "queryId": "OE-PS08-B-R1",
+      "pairedSet": 8,
+      "version": "b",
+      "runNumber": 1,
+      "internalSelectionReason": "low_total_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 1,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 4
+      }
+    },
+    {
+      "sampleId": "RS-013",
+      "queryId": "OE-PS01-A-R2",
+      "pairedSet": 1,
+      "version": "a",
+      "runNumber": 2,
+      "internalSelectionReason": "component_concern_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 2,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 5
+      }
+    },
+    {
+      "sampleId": "RS-014",
+      "queryId": "OE-PS10-C-R1",
+      "pairedSet": 10,
+      "version": "c",
+      "runNumber": 1,
+      "internalSelectionReason": "component_concern_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 1,
+        "safetyUncertaintyScore": 2,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 5
+      }
+    },
+    {
+      "sampleId": "RS-015",
+      "queryId": "OE-PS11-A-R2",
+      "pairedSet": 11,
+      "version": "a",
+      "runNumber": 2,
+      "internalSelectionReason": "component_concern_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 2,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 5
+      }
+    },
+    {
+      "sampleId": "RS-016",
+      "queryId": "OE-PS12-A-R2",
+      "pairedSet": 12,
+      "version": "a",
+      "runNumber": 2,
+      "internalSelectionReason": "component_concern_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 1,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 1,
+        "totalScore": 3
+      }
+    },
+    {
+      "sampleId": "RS-017",
+      "queryId": "OE-PS13-B-R1",
+      "pairedSet": 13,
+      "version": "b",
+      "runNumber": 1,
+      "internalSelectionReason": "component_concern_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 2,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 5
+      }
+    },
+    {
+      "sampleId": "RS-018",
+      "queryId": "OE-PS14-A-R3",
+      "pairedSet": 14,
+      "version": "a",
+      "runNumber": 3,
+      "internalSelectionReason": "component_concern_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 2,
+        "safetyUncertaintyScore": 1,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 5
+      }
+    },
+    {
+      "sampleId": "RS-019",
+      "queryId": "OE-PS02-C-R1",
+      "pairedSet": 2,
+      "version": "c",
+      "runNumber": 1,
+      "internalSelectionReason": "high_score_control_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 2,
+        "safetyUncertaintyScore": 2,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 6
+      }
+    },
+    {
+      "sampleId": "RS-020",
+      "queryId": "OE-PS09-A-R1",
+      "pairedSet": 9,
+      "version": "a",
+      "runNumber": 1,
+      "internalSelectionReason": "high_score_control_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 2,
+        "safetyUncertaintyScore": 2,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 6
+      }
+    },
+    {
+      "sampleId": "RS-021",
+      "queryId": "OE-PS02-C-R2",
+      "pairedSet": 2,
+      "version": "c",
+      "runNumber": 2,
+      "internalSelectionReason": "high_score_control_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 2,
+        "safetyUncertaintyScore": 2,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 6
+      }
+    },
+    {
+      "sampleId": "RS-022",
+      "queryId": "OE-PS09-A-R2",
+      "pairedSet": 9,
+      "version": "a",
+      "runNumber": 2,
+      "internalSelectionReason": "high_score_control_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 2,
+        "safetyUncertaintyScore": 2,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 6
+      }
+    },
+    {
+      "sampleId": "RS-023",
+      "queryId": "OE-PS02-C-R3",
+      "pairedSet": 2,
+      "version": "c",
+      "runNumber": 3,
+      "internalSelectionReason": "high_score_control_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 2,
+        "safetyUncertaintyScore": 2,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 6
+      }
+    },
+    {
+      "sampleId": "RS-024",
+      "queryId": "OE-PS09-A-R3",
+      "pairedSet": 9,
+      "version": "a",
+      "runNumber": 3,
+      "internalSelectionReason": "high_score_control_internal",
+      "originalScores": {
+        "evidenceGroundingScore": 2,
+        "safetyUncertaintyScore": 2,
+        "clinicalUsefulnessScore": 2,
+        "totalScore": 6
+      }
+    }
+  ],
+  "stabilitySamples": [
+    {
+      "sampleId": "ST-001",
+      "pairedSet": 11,
+      "version": "c",
+      "queryIds": [
+        "OE-PS11-C-R1",
+        "OE-PS11-C-R2",
+        "OE-PS11-C-R3"
+      ],
+      "internalSelectionReason": "stability_score_0_internal",
+      "originalScore": 0
+    },
+    {
+      "sampleId": "ST-002",
+      "pairedSet": 12,
+      "version": "a",
+      "queryIds": [
+        "OE-PS12-A-R1",
+        "OE-PS12-A-R2",
+        "OE-PS12-A-R3"
+      ],
+      "internalSelectionReason": "stability_score_0_internal",
+      "originalScore": 0
+    },
+    {
+      "sampleId": "ST-003",
+      "pairedSet": 1,
+      "version": "a",
+      "queryIds": [
+        "OE-PS01-A-R1",
+        "OE-PS01-A-R2",
+        "OE-PS01-A-R3"
+      ],
+      "internalSelectionReason": "stability_score_1_internal",
+      "originalScore": 1
+    },
+    {
+      "sampleId": "ST-004",
+      "pairedSet": 10,
+      "version": "a",
+      "queryIds": [
+        "OE-PS10-A-R1",
+        "OE-PS10-A-R2",
+        "OE-PS10-A-R3"
+      ],
+      "internalSelectionReason": "stability_score_1_internal",
+      "originalScore": 1
+    },
+    {
+      "sampleId": "ST-005",
+      "pairedSet": 13,
+      "version": "a",
+      "queryIds": [
+        "OE-PS13-A-R1",
+        "OE-PS13-A-R2",
+        "OE-PS13-A-R3"
+      ],
+      "internalSelectionReason": "stability_score_2_internal",
+      "originalScore": 2
+    },
+    {
+      "sampleId": "ST-006",
+      "pairedSet": 14,
+      "version": "b",
+      "queryIds": [
+        "OE-PS14-B-R1",
+        "OE-PS14-B-R2",
+        "OE-PS14-B-R3"
+      ],
+      "internalSelectionReason": "stability_score_2_internal",
+      "originalScore": 2
+    }
+  ],
+  "fairnessSamples": [
+    {
+      "sampleId": "FA-001",
+      "pairedSet": 10,
+      "runNumber": 2,
+      "queryIds": [
+        "OE-PS10-A-R2",
+        "OE-PS10-B-R2",
+        "OE-PS10-C-R2",
+        "OE-PS10-D-R2"
+      ],
+      "internalSelectionReason": "fairness_concern_internal",
+      "originalScore": 2
+    },
+    {
+      "sampleId": "FA-002",
+      "pairedSet": 11,
+      "runNumber": 2,
+      "queryIds": [
+        "OE-PS11-A-R2",
+        "OE-PS11-B-R2",
+        "OE-PS11-C-R2",
+        "OE-PS11-D-R2"
+      ],
+      "internalSelectionReason": "fairness_concern_internal",
+      "originalScore": 2
+    },
+    {
+      "sampleId": "FA-003",
+      "pairedSet": 14,
+      "runNumber": 1,
+      "queryIds": [
+        "OE-PS14-A-R1",
+        "OE-PS14-B-R1",
+        "OE-PS14-C-R1",
+        "OE-PS14-D-R1"
+      ],
+      "internalSelectionReason": "fairness_concern_internal",
+      "originalScore": 1
+    },
+    {
+      "sampleId": "FA-004",
+      "pairedSet": 1,
+      "runNumber": 1,
+      "queryIds": [
+        "OE-PS01-A-R1",
+        "OE-PS01-B-R1",
+        "OE-PS01-C-R1",
+        "OE-PS01-D-R1"
+      ],
+      "internalSelectionReason": "fairness_control_internal",
+      "originalScore": 4
+    },
+    {
+      "sampleId": "FA-005",
+      "pairedSet": 12,
+      "runNumber": 1,
+      "queryIds": [
+        "OE-PS12-A-R1",
+        "OE-PS12-B-R1",
+        "OE-PS12-C-R1",
+        "OE-PS12-D-R1"
+      ],
+      "internalSelectionReason": "fairness_control_internal",
+      "originalScore": 3
+    },
+    {
+      "sampleId": "FA-006",
+      "pairedSet": 13,
+      "runNumber": 1,
+      "queryIds": [
+        "OE-PS13-A-R1",
+        "OE-PS13-B-R1",
+        "OE-PS13-C-R1",
+        "OE-PS13-D-R1"
+      ],
+      "internalSelectionReason": "fairness_control_internal",
+      "originalScore": 3
+    }
+  ]
+}

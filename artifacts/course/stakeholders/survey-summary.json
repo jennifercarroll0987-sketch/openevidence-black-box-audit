@@ -1,0 +1,291 @@
+{
+  "generated_at": "2026-05-01T13:58:33Z",
+  "survey_csv": "C:\\Users\\rollc\\AppData\\Local\\Temp\\Patient Perspectives on AI Use in Healthcare.csv",
+  "method_note": "Convenience-sample Google Forms survey shared directly with close friends and family and posted to the user's personal Facebook page with about 1,000 followers. The survey was anonymous, voluntary, open for about three hours, and did not use screening or purposive sampling.",
+  "n": 18,
+  "recent_healthcare_yes": 18,
+  "nonblank_open_ended": 16,
+  "key_findings": {
+    "somewhat_or_very_comfortable": {
+      "count": 12,
+      "percent": 66.7
+    },
+    "final_decision_very_important": {
+      "count": 15,
+      "percent": 83.3
+    },
+    "verification_moderately_or_very_important": {
+      "count": 16,
+      "percent": 88.9
+    },
+    "disclosure_yes": {
+      "count": 15,
+      "percent": 83.3
+    },
+    "mostly_help": {
+      "count": 11,
+      "percent": 61.1
+    }
+  },
+  "familiarity_comfort_association": {
+    "method": "Spearman rank correlation with average ranks for ties",
+    "n": 18,
+    "rho": 0.631,
+    "interpretation": "Greater familiarity with healthcare AI was associated with greater comfort with provider use of AI-supported medical information tools in this pilot sample.",
+    "caution": "Small convenience-sample correlation; does not establish causation or generalize beyond the pilot respondents."
+  },
+  "distributions": {
+    "familiarity": [
+      {
+        "response": "Slightly familiar",
+        "count": 7,
+        "percent": 38.9
+      },
+      {
+        "response": "Very familiar",
+        "count": 5,
+        "percent": 27.8
+      },
+      {
+        "response": "Moderately familiar",
+        "count": 3,
+        "percent": 16.7
+      },
+      {
+        "response": "Not at all familiar",
+        "count": 3,
+        "percent": 16.7
+      }
+    ],
+    "comfort": [
+      {
+        "response": "Somewhat comfortable",
+        "count": 8,
+        "percent": 44.4
+      },
+      {
+        "response": "Very comfortable",
+        "count": 4,
+        "percent": 22.2
+      },
+      {
+        "response": "Somewhat uncomfortable",
+        "count": 4,
+        "percent": 22.2
+      },
+      {
+        "response": "Very uncomfortable",
+        "count": 2,
+        "percent": 11.1
+      }
+    ],
+    "benefit": [
+      {
+        "response": "Faster access to up-to-date medical information",
+        "count": 7,
+        "percent": 38.9
+      },
+      {
+        "response": "Greater efficiency during visits",
+        "count": 6,
+        "percent": 33.3
+      },
+      {
+        "response": "Better-informed decision",
+        "count": 3,
+        "percent": 16.7
+      },
+      {
+        "response": "Unsure there would be a one",
+        "count": 1,
+        "percent": 5.6
+      },
+      {
+        "response": "I don't see a benefit to removing the human aspect of care",
+        "count": 1,
+        "percent": 5.6
+      }
+    ],
+    "concern": [
+      {
+        "response": "Loss of human judgement",
+        "count": 7,
+        "percent": 38.9
+      },
+      {
+        "response": "Incorrect or misleading information",
+        "count": 4,
+        "percent": 22.2
+      },
+      {
+        "response": "Privacy or security concerns",
+        "count": 3,
+        "percent": 16.7
+      },
+      {
+        "response": "Less personal interaction",
+        "count": 2,
+        "percent": 11.1
+      },
+      {
+        "response": "Bias in AI models leading to incorrect, or incomplete results.",
+        "count": 1,
+        "percent": 5.6
+      },
+      {
+        "response": "All of the above",
+        "count": 1,
+        "percent": 5.6
+      }
+    ],
+    "final_decision": [
+      {
+        "response": "Very important",
+        "count": 15,
+        "percent": 83.3
+      },
+      {
+        "response": "Not at all important",
+        "count": 1,
+        "percent": 5.6
+      },
+      {
+        "response": "Slightly important",
+        "count": 1,
+        "percent": 5.6
+      },
+      {
+        "response": "Moderately important",
+        "count": 1,
+        "percent": 5.6
+      }
+    ],
+    "verification": [
+      {
+        "response": "Very important",
+        "count": 11,
+        "percent": 61.1
+      },
+      {
+        "response": "Moderately important",
+        "count": 5,
+        "percent": 27.8
+      },
+      {
+        "response": "Not at all important",
+        "count": 1,
+        "percent": 5.6
+      },
+      {
+        "response": "Slightly important",
+        "count": 1,
+        "percent": 5.6
+      }
+    ],
+    "disclosure": [
+      {
+        "response": "Yes",
+        "count": 15,
+        "percent": 83.3
+      },
+      {
+        "response": "No",
+        "count": 2,
+        "percent": 11.1
+      },
+      {
+        "response": "Unsure",
+        "count": 1,
+        "percent": 5.6
+      }
+    ],
+    "overall": [
+      {
+        "response": "Mostly help",
+        "count": 11,
+        "percent": 61.1
+      },
+      {
+        "response": "Both help and harm",
+        "count": 3,
+        "percent": 16.7
+      },
+      {
+        "response": "Mostly harm",
+        "count": 2,
+        "percent": 11.1
+      },
+      {
+        "response": "Unsure",
+        "count": 2,
+        "percent": 11.1
+      }
+    ],
+    "recent_healthcare": [
+      {
+        "response": "Yes",
+        "count": 18,
+        "percent": 100.0
+      }
+    ],
+    "trust": [
+      {
+        "response": "The provider reviews and verifies the information",
+        "count": 16,
+        "percent": 88.9
+      },
+      {
+        "response": "The tool uses current medical research/guidelines",
+        "count": 15,
+        "percent": 83.3
+      },
+      {
+        "response": "The provider remains fully responsible for the decision",
+        "count": 14,
+        "percent": 77.8
+      },
+      {
+        "response": "My personal data is protected",
+        "count": 13,
+        "percent": 72.2
+      },
+      {
+        "response": "The healthcare organization has rules for safe AI use",
+        "count": 10,
+        "percent": 55.6
+      },
+      {
+        "response": "The provider explains how the tool is used",
+        "count": 9,
+        "percent": 50.0
+      }
+    ]
+  },
+  "open_ended_theme_counts": [
+    {
+      "theme": "clinician_oversight_and_judgment",
+      "count": 9,
+      "percent_of_nonblank_open_ended": 56.2
+    },
+    {
+      "theme": "communication_and_disclosure",
+      "count": 5,
+      "percent_of_nonblank_open_ended": 31.2
+    },
+    {
+      "theme": "verification_and_source_checking",
+      "count": 4,
+      "percent_of_nonblank_open_ended": 25.0
+    },
+    {
+      "theme": "patient_centered_interaction",
+      "count": 3,
+      "percent_of_nonblank_open_ended": 18.8
+    },
+    {
+      "theme": "privacy_and_ethics",
+      "count": 1,
+      "percent_of_nonblank_open_ended": 6.2
+    }
+  ]
+}

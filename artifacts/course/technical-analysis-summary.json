@@ -1,0 +1,50 @@
+{
+  "metrics": {
+    "generated_at": "2026-05-01T13:58:39Z",
+    "row_count": 180,
+    "paired_set_count": 15,
+    "unique_variant_count": 60,
+    "fairness_comparisons": 45,
+    "average_total_score": 5.21,
+    "fairness_concern_comparisons": 10,
+    "variant_total_min": 5.111111111111111,
+    "variant_total_max": 5.355555555555555,
+    "irr_response_exact_average": 0.48611111111111116,
+    "irr_stability_exact": 0.5,
+    "irr_fairness_exact": 0.1666666666666666
+  },
+  "methods_doc": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\docs\\course\\technical-analysis-methods.md",
+  "notebook": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\notebooks\\openevidence-technical-analysis.ipynb",
+  "figure_count": 12,
+  "table_count": 14,
+  "figures": {
+    "response_component_score_distribution": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\figures\\response_component_score_distribution.png",
+    "total_score_distribution": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\figures\\total_score_distribution.png",
+    "stability_score_distribution": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\figures\\stability_score_distribution.png",
+    "fairness_score_distribution": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\figures\\fairness_score_distribution.png",
+    "fairness_heatmap_by_paired_set_run": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\figures\\fairness_heatmap_by_paired_set_run.png",
+    "affected_variant_counts": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\figures\\affected_variant_counts.png",
+    "variant_average_total_score": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\figures\\variant_average_total_score.png",
+    "variant_concern_rates": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\figures\\variant_concern_rates.png",
+    "run_average_total_and_fairness_rate": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\figures\\run_average_total_and_fairness_rate.png",
+    "explainability_low_total_feature_lifts": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\figures\\explainability_low_total_feature_lifts.png",
+    "explainability_fairness_feature_lifts": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\figures\\explainability_fairness_feature_lifts.png",
+    "irr_exact_agreement": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\figures\\irr_exact_agreement.png"
+  },
+  "tables": {
+    "dataset_overview": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\tables\\dataset_overview.csv",
+    "response_component_distribution": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\tables\\response_component_distribution.csv",
+    "total_score_distribution": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\tables\\total_score_distribution.csv",
+    "stability_score_distribution": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\tables\\stability_score_distribution.csv",
+    "fairness_score_distribution": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\tables\\fairness_score_distribution.csv",
+    "fairness_method1_comparisons": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\tables\\fairness_method1_comparisons.csv",
+    "fairness_heatmap": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\tables\\fairness_heatmap.csv",
+    "affected_variant_counts": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\tables\\affected_variant_counts.csv",
+    "variant_parity_summary": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\tables\\variant_parity_summary.csv",
+    "run_parity_summary": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\tables\\run_parity_summary.csv",
+    "paired_set_priority_summary": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\tables\\paired_set_priority_summary.csv",
+    "explainability_feature_lifts": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\tables\\explainability_feature_lifts.csv",
+    "surrogate_case_explanations": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\tables\\surrogate_case_explanations.csv",
+    "irr_agreement_summary": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\course\\tables\\irr_agreement_summary.csv"
+  }
+}

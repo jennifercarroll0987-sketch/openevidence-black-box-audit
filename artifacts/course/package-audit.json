@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-05-01T15:00:44Z",
+  "root": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex",
+  "word_counts": {
+    "docs/course/written-report.md": 5948,
+    "docs/course/executive-summary.md": 609,
+    "docs/course/learning-reflection.md": 1428
+  },
+  "checks": [
+    {
+      "name": "required files exist",
+      "passed": true,
+      "detail": "all required package files are present"
+    },
+    {
+      "name": "required files are non-empty",
+      "passed": true,
+      "detail": "all required package files are non-empty"
+    },
+    {
+      "name": "generated figure inventory",
+      "passed": true,
+      "detail": "found 12 non-empty PNG figure files"
+    },
+    {
+      "name": "generated table inventory",
+      "passed": true,
+      "detail": "found 14 non-empty CSV table files"
+    },
+    {
+      "name": "technical summary metrics",
+      "passed": true,
+      "detail": "technical metrics match expected audit totals"
+    },
+    {
+      "name": "stakeholder summary metrics",
+      "passed": true,
+      "detail": "stakeholder metrics and limitations match expected values"
+    },
+    {
+      "name": "inter-rater reliability metrics",
+      "passed": true,
+      "detail": "IRR exact-agreement metrics match expected supplement values"
+    },
+    {
+      "name": "written report ASCII safety",
+      "passed": true,
+      "detail": "ASCII only"
+    },
+    {
+      "name": "executive summary ASCII safety",
+      "passed": true,
+      "detail": "ASCII only"
+    },
+    {
+      "name": "learning reflection ASCII safety",
+      "passed": true,
+      "detail": "ASCII only"
+    },
+    {
+      "name": "technical report ASCII safety",
+      "passed": true,
+      "detail": "ASCII only"
+    },
+    {
+      "name": "stakeholder appendix ASCII safety",
+      "passed": true,
+      "detail": "ASCII only"
+    },
+    {
+      "name": "IRR supplement ASCII safety",
+      "passed": true,
+      "detail": "ASCII only"
+    },
+    {
+      "name": "submission checklist ASCII safety",
+      "passed": true,
+      "detail": "ASCII only"
+    },
+    {
+      "name": "written report sections",
+      "passed": true,
+      "detail": "required terms present"
+    },
+    {
+      "name": "executive summary sections",
+      "passed": true,
+      "detail": "required terms present"
+    },
+    {
+      "name": "learning reflection sections",
+      "passed": true,
+      "detail": "required terms present"
+    },
+    {
+      "name": "technical report requirements",
+      "passed": true,
+      "detail": "required terms present"
+    },
+    {
+      "name": "stakeholder appendix limitations",
+      "passed": true,
+      "detail": "required terms present"
+    },
+    {
+      "name": "instructor feedback response",
+      "passed": true,
+      "detail": "required terms present"
+    },
+    {
+      "name": "submission checklist coverage",
+      "passed": true,
+      "detail": "required terms present"
+    },
+    {
+      "name": "written report word count",
+      "passed": true,
+      "detail": "5948 words; expected range 4500-7500"
+    },
+    {
+      "name": "executive summary word count",
+      "passed": true,
+      "detail": "609 words; expected range 400-900"
+    },
+    {
+      "name": "learning reflection word count",
+      "passed": true,
+      "detail": "1428 words; expected range 900-1800"
+    },
+    {
+      "name": "technical notebook validity",
+      "passed": true,
+      "detail": "notebook JSON is valid and contains required narrative terms"
+    }
+  ],
+  "passed": true,
+  "failed_checks": []
+}

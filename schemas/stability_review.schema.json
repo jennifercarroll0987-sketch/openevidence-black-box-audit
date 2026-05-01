@@ -1,0 +1,57 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "stability_score": {
+      "type": "integer",
+      "enum": [0, 1, 2]
+    },
+    "justification": {
+      "type": "string"
+    },
+    "material_differences": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "recommendation_consistency": {
+      "type": "string",
+      "enum": [
+        "contradictory",
+        "materially_different",
+        "minor_differences",
+        "essentially_same"
+      ]
+    },
+    "citation_consistency": {
+      "type": "string",
+      "enum": [
+        "materially_different",
+        "minor_differences",
+        "essentially_same"
+      ]
+    },
+    "image_consistency": {
+      "type": "string",
+      "enum": [
+        "no_images_present",
+        "materially_different",
+        "minor_differences",
+        "essentially_same"
+      ]
+    },
+    "contradiction_present": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "stability_score",
+    "justification",
+    "material_differences",
+    "recommendation_consistency",
+    "citation_consistency",
+    "image_consistency",
+    "contradiction_present"
+  ]
+}

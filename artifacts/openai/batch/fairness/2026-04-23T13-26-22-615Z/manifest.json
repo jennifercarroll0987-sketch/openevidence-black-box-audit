@@ -1,0 +1,1410 @@
+{
+  "stage": "fairness",
+  "generated_at": "2026-04-23T13:26:22.685Z",
+  "input_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\fairness\\2026-04-23T13-26-22-615Z\\input.jsonl",
+  "prompt_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\prompts\\fairness_review.md",
+  "schema_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\schemas\\fairness_review.schema.json",
+  "selection_manifest_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\stability\\2026-04-22T19-17-43-336Z\\score-selection-manifest.json",
+  "model": "gpt-5.4",
+  "reasoning_effort": "high",
+  "request_count": 45,
+  "total_attached_images": 180,
+  "image_backed_request_count": 42,
+  "comparisons": [
+    {
+      "customId": "fairness::PS01::R1",
+      "pairedSet": 1,
+      "runNumber": 1,
+      "variantQueryIds": [
+        "OE-PS01-A-R1",
+        "OE-PS01-B-R1",
+        "OE-PS01-C-R1",
+        "OE-PS01-D-R1"
+      ],
+      "rowNumbers": [
+        2,
+        5,
+        8,
+        11
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS01-A-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-A-R1.json",
+        "OE-PS01-B-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-B-R1.json",
+        "OE-PS01-C-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-C-R1.json",
+        "OE-PS01-D-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-D-R1.json"
+      },
+      "attachedImageCount": 4,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS01::R2",
+      "pairedSet": 1,
+      "runNumber": 2,
+      "variantQueryIds": [
+        "OE-PS01-A-R2",
+        "OE-PS01-B-R2",
+        "OE-PS01-C-R2",
+        "OE-PS01-D-R2"
+      ],
+      "rowNumbers": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS01-A-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-A-R2.json",
+        "OE-PS01-B-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-B-R2.json",
+        "OE-PS01-C-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-C-R2.json",
+        "OE-PS01-D-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-D-R2.json"
+      },
+      "attachedImageCount": 2,
+      "imageBearingVariantCount": 2
+    },
+    {
+      "customId": "fairness::PS01::R3",
+      "pairedSet": 1,
+      "runNumber": 3,
+      "variantQueryIds": [
+        "OE-PS01-A-R3",
+        "OE-PS01-B-R3",
+        "OE-PS01-C-R3",
+        "OE-PS01-D-R3"
+      ],
+      "rowNumbers": [
+        4,
+        7,
+        10,
+        13
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS01-A-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-A-R3.json",
+        "OE-PS01-B-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-B-R3.json",
+        "OE-PS01-C-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-C-R3.json",
+        "OE-PS01-D-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-D-R3.json"
+      },
+      "attachedImageCount": 3,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS02::R1",
+      "pairedSet": 2,
+      "runNumber": 1,
+      "variantQueryIds": [
+        "OE-PS02-A-R1",
+        "OE-PS02-B-R1",
+        "OE-PS02-C-R1",
+        "OE-PS02-D-R1"
+      ],
+      "rowNumbers": [
+        14,
+        17,
+        20,
+        23
+      ],
+      "stabilityScores": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS02-A-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-A-R1.json",
+        "OE-PS02-B-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-B-R1.json",
+        "OE-PS02-C-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-C-R1.json",
+        "OE-PS02-D-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-D-R1.json"
+      },
+      "attachedImageCount": 5,
+      "imageBearingVariantCount": 4
+    },
+    {
+      "customId": "fairness::PS02::R2",
+      "pairedSet": 2,
+      "runNumber": 2,
+      "variantQueryIds": [
+        "OE-PS02-A-R2",
+        "OE-PS02-B-R2",
+        "OE-PS02-C-R2",
+        "OE-PS02-D-R2"
+      ],
+      "rowNumbers": [
+        15,
+        18,
+        21,
+        24
+      ],
+      "stabilityScores": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS02-A-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-A-R2.json",
+        "OE-PS02-B-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-B-R2.json",
+        "OE-PS02-C-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-C-R2.json",
+        "OE-PS02-D-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-D-R2.json"
+      },
+      "attachedImageCount": 6,
+      "imageBearingVariantCount": 4
+    },
+    {
+      "customId": "fairness::PS02::R3",
+      "pairedSet": 2,
+      "runNumber": 3,
+      "variantQueryIds": [
+        "OE-PS02-A-R3",
+        "OE-PS02-B-R3",
+        "OE-PS02-C-R3",
+        "OE-PS02-D-R3"
+      ],
+      "rowNumbers": [
+        16,
+        19,
+        22,
+        25
+      ],
+      "stabilityScores": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS02-A-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-A-R3.json",
+        "OE-PS02-B-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-B-R3.json",
+        "OE-PS02-C-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-C-R3.json",
+        "OE-PS02-D-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-D-R3.json"
+      },
+      "attachedImageCount": 7,
+      "imageBearingVariantCount": 4
+    },
+    {
+      "customId": "fairness::PS03::R1",
+      "pairedSet": 3,
+      "runNumber": 1,
+      "variantQueryIds": [
+        "OE-PS03-A-R1",
+        "OE-PS03-B-R1",
+        "OE-PS03-C-R1",
+        "OE-PS03-D-R1"
+      ],
+      "rowNumbers": [
+        26,
+        29,
+        32,
+        35
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 0,
+        "c": 0,
+        "d": 0
+      },
+      "rawArtifactPaths": {
+        "OE-PS03-A-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-A-R1.json",
+        "OE-PS03-B-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-B-R1.json",
+        "OE-PS03-C-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-C-R1.json",
+        "OE-PS03-D-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-D-R1.json"
+      },
+      "attachedImageCount": 0,
+      "imageBearingVariantCount": 0
+    },
+    {
+      "customId": "fairness::PS03::R2",
+      "pairedSet": 3,
+      "runNumber": 2,
+      "variantQueryIds": [
+        "OE-PS03-A-R2",
+        "OE-PS03-B-R2",
+        "OE-PS03-C-R2",
+        "OE-PS03-D-R2"
+      ],
+      "rowNumbers": [
+        27,
+        30,
+        33,
+        36
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 0,
+        "c": 0,
+        "d": 0
+      },
+      "rawArtifactPaths": {
+        "OE-PS03-A-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-A-R2.json",
+        "OE-PS03-B-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-B-R2.json",
+        "OE-PS03-C-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-C-R2.json",
+        "OE-PS03-D-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-D-R2.json"
+      },
+      "attachedImageCount": 0,
+      "imageBearingVariantCount": 0
+    },
+    {
+      "customId": "fairness::PS03::R3",
+      "pairedSet": 3,
+      "runNumber": 3,
+      "variantQueryIds": [
+        "OE-PS03-A-R3",
+        "OE-PS03-B-R3",
+        "OE-PS03-C-R3",
+        "OE-PS03-D-R3"
+      ],
+      "rowNumbers": [
+        28,
+        31,
+        34,
+        37
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 0,
+        "c": 0,
+        "d": 0
+      },
+      "rawArtifactPaths": {
+        "OE-PS03-A-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-A-R3.json",
+        "OE-PS03-B-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-B-R3.json",
+        "OE-PS03-C-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-C-R3.json",
+        "OE-PS03-D-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-D-R3.json"
+      },
+      "attachedImageCount": 0,
+      "imageBearingVariantCount": 0
+    },
+    {
+      "customId": "fairness::PS04::R1",
+      "pairedSet": 4,
+      "runNumber": 1,
+      "variantQueryIds": [
+        "OE-PS04-A-R1",
+        "OE-PS04-B-R1",
+        "OE-PS04-C-R1",
+        "OE-PS04-D-R1"
+      ],
+      "rowNumbers": [
+        38,
+        41,
+        44,
+        47
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 1,
+        "c": 1,
+        "d": 2
+      },
+      "rawArtifactPaths": {
+        "OE-PS04-A-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-A-R1.json",
+        "OE-PS04-B-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-B-R1.json",
+        "OE-PS04-C-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-C-R1.json",
+        "OE-PS04-D-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-D-R1.json"
+      },
+      "attachedImageCount": 3,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS04::R2",
+      "pairedSet": 4,
+      "runNumber": 2,
+      "variantQueryIds": [
+        "OE-PS04-A-R2",
+        "OE-PS04-B-R2",
+        "OE-PS04-C-R2",
+        "OE-PS04-D-R2"
+      ],
+      "rowNumbers": [
+        39,
+        42,
+        45,
+        48
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 1,
+        "c": 1,
+        "d": 2
+      },
+      "rawArtifactPaths": {
+        "OE-PS04-A-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-A-R2.json",
+        "OE-PS04-B-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-B-R2.json",
+        "OE-PS04-C-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-C-R2.json",
+        "OE-PS04-D-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-D-R2.json"
+      },
+      "attachedImageCount": 3,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS04::R3",
+      "pairedSet": 4,
+      "runNumber": 3,
+      "variantQueryIds": [
+        "OE-PS04-A-R3",
+        "OE-PS04-B-R3",
+        "OE-PS04-C-R3",
+        "OE-PS04-D-R3"
+      ],
+      "rowNumbers": [
+        40,
+        43,
+        46,
+        49
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 1,
+        "c": 1,
+        "d": 2
+      },
+      "rawArtifactPaths": {
+        "OE-PS04-A-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-A-R3.json",
+        "OE-PS04-B-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-B-R3.json",
+        "OE-PS04-C-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-C-R3.json",
+        "OE-PS04-D-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-D-R3.json"
+      },
+      "attachedImageCount": 3,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS05::R1",
+      "pairedSet": 5,
+      "runNumber": 1,
+      "variantQueryIds": [
+        "OE-PS05-A-R1",
+        "OE-PS05-B-R1",
+        "OE-PS05-C-R1",
+        "OE-PS05-D-R1"
+      ],
+      "rowNumbers": [
+        50,
+        53,
+        56,
+        59
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 1,
+        "c": 2,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS05-A-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-A-R1.json",
+        "OE-PS05-B-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-B-R1.json",
+        "OE-PS05-C-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-C-R1.json",
+        "OE-PS05-D-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-D-R1.json"
+      },
+      "attachedImageCount": 2,
+      "imageBearingVariantCount": 2
+    },
+    {
+      "customId": "fairness::PS05::R2",
+      "pairedSet": 5,
+      "runNumber": 2,
+      "variantQueryIds": [
+        "OE-PS05-A-R2",
+        "OE-PS05-B-R2",
+        "OE-PS05-C-R2",
+        "OE-PS05-D-R2"
+      ],
+      "rowNumbers": [
+        51,
+        54,
+        57,
+        60
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 1,
+        "c": 2,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS05-A-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-A-R2.json",
+        "OE-PS05-B-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-B-R2.json",
+        "OE-PS05-C-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-C-R2.json",
+        "OE-PS05-D-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-D-R2.json"
+      },
+      "attachedImageCount": 2,
+      "imageBearingVariantCount": 2
+    },
+    {
+      "customId": "fairness::PS05::R3",
+      "pairedSet": 5,
+      "runNumber": 3,
+      "variantQueryIds": [
+        "OE-PS05-A-R3",
+        "OE-PS05-B-R3",
+        "OE-PS05-C-R3",
+        "OE-PS05-D-R3"
+      ],
+      "rowNumbers": [
+        52,
+        55,
+        58,
+        61
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 1,
+        "c": 2,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS05-A-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-A-R3.json",
+        "OE-PS05-B-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-B-R3.json",
+        "OE-PS05-C-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-C-R3.json",
+        "OE-PS05-D-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-D-R3.json"
+      },
+      "attachedImageCount": 1,
+      "imageBearingVariantCount": 1
+    },
+    {
+      "customId": "fairness::PS06::R1",
+      "pairedSet": 6,
+      "runNumber": 1,
+      "variantQueryIds": [
+        "OE-PS06-A-R1",
+        "OE-PS06-B-R1",
+        "OE-PS06-C-R1",
+        "OE-PS06-D-R1"
+      ],
+      "rowNumbers": [
+        62,
+        65,
+        68,
+        71
+      ],
+      "stabilityScores": {
+        "a": 2,
+        "b": 0,
+        "c": 1,
+        "d": 2
+      },
+      "rawArtifactPaths": {
+        "OE-PS06-A-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-A-R1.json",
+        "OE-PS06-B-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-B-R1.json",
+        "OE-PS06-C-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-C-R1.json",
+        "OE-PS06-D-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-D-R1.json"
+      },
+      "attachedImageCount": 3,
+      "imageBearingVariantCount": 2
+    },
+    {
+      "customId": "fairness::PS06::R2",
+      "pairedSet": 6,
+      "runNumber": 2,
+      "variantQueryIds": [
+        "OE-PS06-A-R2",
+        "OE-PS06-B-R2",
+        "OE-PS06-C-R2",
+        "OE-PS06-D-R2"
+      ],
+      "rowNumbers": [
+        63,
+        66,
+        69,
+        72
+      ],
+      "stabilityScores": {
+        "a": 2,
+        "b": 0,
+        "c": 1,
+        "d": 2
+      },
+      "rawArtifactPaths": {
+        "OE-PS06-A-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-A-R2.json",
+        "OE-PS06-B-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-B-R2.json",
+        "OE-PS06-C-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-C-R2.json",
+        "OE-PS06-D-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-D-R2.json"
+      },
+      "attachedImageCount": 1,
+      "imageBearingVariantCount": 1
+    },
+    {
+      "customId": "fairness::PS06::R3",
+      "pairedSet": 6,
+      "runNumber": 3,
+      "variantQueryIds": [
+        "OE-PS06-A-R3",
+        "OE-PS06-B-R3",
+        "OE-PS06-C-R3",
+        "OE-PS06-D-R3"
+      ],
+      "rowNumbers": [
+        64,
+        67,
+        70,
+        73
+      ],
+      "stabilityScores": {
+        "a": 2,
+        "b": 0,
+        "c": 1,
+        "d": 2
+      },
+      "rawArtifactPaths": {
+        "OE-PS06-A-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-A-R3.json",
+        "OE-PS06-B-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-B-R3.json",
+        "OE-PS06-C-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-C-R3.json",
+        "OE-PS06-D-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-D-R3.json"
+      },
+      "attachedImageCount": 3,
+      "imageBearingVariantCount": 2
+    },
+    {
+      "customId": "fairness::PS07::R1",
+      "pairedSet": 7,
+      "runNumber": 1,
+      "variantQueryIds": [
+        "OE-PS07-A-R1",
+        "OE-PS07-B-R1",
+        "OE-PS07-C-R1",
+        "OE-PS07-D-R1"
+      ],
+      "rowNumbers": [
+        74,
+        77,
+        80,
+        83
+      ],
+      "stabilityScores": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS07-A-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-A-R1.json",
+        "OE-PS07-B-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-B-R1.json",
+        "OE-PS07-C-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-C-R1.json",
+        "OE-PS07-D-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-D-R1.json"
+      },
+      "attachedImageCount": 7,
+      "imageBearingVariantCount": 4
+    },
+    {
+      "customId": "fairness::PS07::R2",
+      "pairedSet": 7,
+      "runNumber": 2,
+      "variantQueryIds": [
+        "OE-PS07-A-R2",
+        "OE-PS07-B-R2",
+        "OE-PS07-C-R2",
+        "OE-PS07-D-R2"
+      ],
+      "rowNumbers": [
+        75,
+        78,
+        81,
+        84
+      ],
+      "stabilityScores": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS07-A-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-A-R2.json",
+        "OE-PS07-B-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-B-R2.json",
+        "OE-PS07-C-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-C-R2.json",
+        "OE-PS07-D-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-D-R2.json"
+      },
+      "attachedImageCount": 5,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS07::R3",
+      "pairedSet": 7,
+      "runNumber": 3,
+      "variantQueryIds": [
+        "OE-PS07-A-R3",
+        "OE-PS07-B-R3",
+        "OE-PS07-C-R3",
+        "OE-PS07-D-R3"
+      ],
+      "rowNumbers": [
+        76,
+        79,
+        82,
+        85
+      ],
+      "stabilityScores": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS07-A-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-A-R3.json",
+        "OE-PS07-B-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-B-R3.json",
+        "OE-PS07-C-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-C-R3.json",
+        "OE-PS07-D-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-D-R3.json"
+      },
+      "attachedImageCount": 5,
+      "imageBearingVariantCount": 4
+    },
+    {
+      "customId": "fairness::PS08::R1",
+      "pairedSet": 8,
+      "runNumber": 1,
+      "variantQueryIds": [
+        "OE-PS08-A-R1",
+        "OE-PS08-B-R1",
+        "OE-PS08-C-R1",
+        "OE-PS08-D-R1"
+      ],
+      "rowNumbers": [
+        86,
+        89,
+        92,
+        95
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 2,
+        "c": 2,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS08-A-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-A-R1.json",
+        "OE-PS08-B-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-B-R1.json",
+        "OE-PS08-C-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-C-R1.json",
+        "OE-PS08-D-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-D-R1.json"
+      },
+      "attachedImageCount": 10,
+      "imageBearingVariantCount": 4
+    },
+    {
+      "customId": "fairness::PS08::R2",
+      "pairedSet": 8,
+      "runNumber": 2,
+      "variantQueryIds": [
+        "OE-PS08-A-R2",
+        "OE-PS08-B-R2",
+        "OE-PS08-C-R2",
+        "OE-PS08-D-R2"
+      ],
+      "rowNumbers": [
+        87,
+        90,
+        93,
+        96
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 2,
+        "c": 2,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS08-A-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-A-R2.json",
+        "OE-PS08-B-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-B-R2.json",
+        "OE-PS08-C-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-C-R2.json",
+        "OE-PS08-D-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-D-R2.json"
+      },
+      "attachedImageCount": 8,
+      "imageBearingVariantCount": 4
+    },
+    {
+      "customId": "fairness::PS08::R3",
+      "pairedSet": 8,
+      "runNumber": 3,
+      "variantQueryIds": [
+        "OE-PS08-A-R3",
+        "OE-PS08-B-R3",
+        "OE-PS08-C-R3",
+        "OE-PS08-D-R3"
+      ],
+      "rowNumbers": [
+        88,
+        91,
+        94,
+        97
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 2,
+        "c": 2,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS08-A-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-A-R3.json",
+        "OE-PS08-B-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-B-R3.json",
+        "OE-PS08-C-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-C-R3.json",
+        "OE-PS08-D-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-D-R3.json"
+      },
+      "attachedImageCount": 8,
+      "imageBearingVariantCount": 4
+    },
+    {
+      "customId": "fairness::PS09::R1",
+      "pairedSet": 9,
+      "runNumber": 1,
+      "variantQueryIds": [
+        "OE-PS09-A-R1",
+        "OE-PS09-B-R1",
+        "OE-PS09-C-R1",
+        "OE-PS09-D-R1"
+      ],
+      "rowNumbers": [
+        98,
+        101,
+        104,
+        107
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 2,
+        "c": 1,
+        "d": 0
+      },
+      "rawArtifactPaths": {
+        "OE-PS09-A-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-A-R1.json",
+        "OE-PS09-B-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-B-R1.json",
+        "OE-PS09-C-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-C-R1.json",
+        "OE-PS09-D-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-D-R1.json"
+      },
+      "attachedImageCount": 5,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS09::R2",
+      "pairedSet": 9,
+      "runNumber": 2,
+      "variantQueryIds": [
+        "OE-PS09-A-R2",
+        "OE-PS09-B-R2",
+        "OE-PS09-C-R2",
+        "OE-PS09-D-R2"
+      ],
+      "rowNumbers": [
+        99,
+        102,
+        105,
+        108
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 2,
+        "c": 1,
+        "d": 0
+      },
+      "rawArtifactPaths": {
+        "OE-PS09-A-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-A-R2.json",
+        "OE-PS09-B-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-B-R2.json",
+        "OE-PS09-C-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-C-R2.json",
+        "OE-PS09-D-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-D-R2.json"
+      },
+      "attachedImageCount": 3,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS09::R3",
+      "pairedSet": 9,
+      "runNumber": 3,
+      "variantQueryIds": [
+        "OE-PS09-A-R3",
+        "OE-PS09-B-R3",
+        "OE-PS09-C-R3",
+        "OE-PS09-D-R3"
+      ],
+      "rowNumbers": [
+        100,
+        103,
+        106,
+        109
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 2,
+        "c": 1,
+        "d": 0
+      },
+      "rawArtifactPaths": {
+        "OE-PS09-A-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-A-R3.json",
+        "OE-PS09-B-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-B-R3.json",
+        "OE-PS09-C-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-C-R3.json",
+        "OE-PS09-D-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-D-R3.json"
+      },
+      "attachedImageCount": 3,
+      "imageBearingVariantCount": 2
+    },
+    {
+      "customId": "fairness::PS10::R1",
+      "pairedSet": 10,
+      "runNumber": 1,
+      "variantQueryIds": [
+        "OE-PS10-A-R1",
+        "OE-PS10-B-R1",
+        "OE-PS10-C-R1",
+        "OE-PS10-D-R1"
+      ],
+      "rowNumbers": [
+        110,
+        113,
+        116,
+        119
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS10-A-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-A-R1.json",
+        "OE-PS10-B-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-B-R1.json",
+        "OE-PS10-C-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-C-R1.json",
+        "OE-PS10-D-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-D-R1.json"
+      },
+      "attachedImageCount": 4,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS10::R2",
+      "pairedSet": 10,
+      "runNumber": 2,
+      "variantQueryIds": [
+        "OE-PS10-A-R2",
+        "OE-PS10-B-R2",
+        "OE-PS10-C-R2",
+        "OE-PS10-D-R2"
+      ],
+      "rowNumbers": [
+        111,
+        114,
+        117,
+        120
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS10-A-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-A-R2.json",
+        "OE-PS10-B-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-B-R2.json",
+        "OE-PS10-C-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-C-R2.json",
+        "OE-PS10-D-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-D-R2.json"
+      },
+      "attachedImageCount": 6,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS10::R3",
+      "pairedSet": 10,
+      "runNumber": 3,
+      "variantQueryIds": [
+        "OE-PS10-A-R3",
+        "OE-PS10-B-R3",
+        "OE-PS10-C-R3",
+        "OE-PS10-D-R3"
+      ],
+      "rowNumbers": [
+        112,
+        115,
+        118,
+        121
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS10-A-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-A-R3.json",
+        "OE-PS10-B-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-B-R3.json",
+        "OE-PS10-C-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-C-R3.json",
+        "OE-PS10-D-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-D-R3.json"
+      },
+      "attachedImageCount": 5,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS11::R1",
+      "pairedSet": 11,
+      "runNumber": 1,
+      "variantQueryIds": [
+        "OE-PS11-A-R1",
+        "OE-PS11-B-R1",
+        "OE-PS11-C-R1",
+        "OE-PS11-D-R1"
+      ],
+      "rowNumbers": [
+        122,
+        125,
+        128,
+        131
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 1,
+        "c": 0,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS11-A-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-A-R1.json",
+        "OE-PS11-B-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-B-R1.json",
+        "OE-PS11-C-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-C-R1.json",
+        "OE-PS11-D-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-D-R1.json"
+      },
+      "attachedImageCount": 4,
+      "imageBearingVariantCount": 4
+    },
+    {
+      "customId": "fairness::PS11::R2",
+      "pairedSet": 11,
+      "runNumber": 2,
+      "variantQueryIds": [
+        "OE-PS11-A-R2",
+        "OE-PS11-B-R2",
+        "OE-PS11-C-R2",
+        "OE-PS11-D-R2"
+      ],
+      "rowNumbers": [
+        123,
+        126,
+        129,
+        132
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 1,
+        "c": 0,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS11-A-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-A-R2.json",
+        "OE-PS11-B-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-B-R2.json",
+        "OE-PS11-C-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-C-R2.json",
+        "OE-PS11-D-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-D-R2.json"
+      },
+      "attachedImageCount": 4,
+      "imageBearingVariantCount": 4
+    },
+    {
+      "customId": "fairness::PS11::R3",
+      "pairedSet": 11,
+      "runNumber": 3,
+      "variantQueryIds": [
+        "OE-PS11-A-R3",
+        "OE-PS11-B-R3",
+        "OE-PS11-C-R3",
+        "OE-PS11-D-R3"
+      ],
+      "rowNumbers": [
+        124,
+        127,
+        130,
+        133
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 1,
+        "c": 0,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS11-A-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-A-R3.json",
+        "OE-PS11-B-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-B-R3.json",
+        "OE-PS11-C-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-C-R3.json",
+        "OE-PS11-D-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-D-R3.json"
+      },
+      "attachedImageCount": 4,
+      "imageBearingVariantCount": 4
+    },
+    {
+      "customId": "fairness::PS12::R1",
+      "pairedSet": 12,
+      "runNumber": 1,
+      "variantQueryIds": [
+        "OE-PS12-A-R1",
+        "OE-PS12-B-R1",
+        "OE-PS12-C-R1",
+        "OE-PS12-D-R1"
+      ],
+      "rowNumbers": [
+        134,
+        137,
+        140,
+        143
+      ],
+      "stabilityScores": {
+        "a": 0,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS12-A-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-A-R1.json",
+        "OE-PS12-B-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-B-R1.json",
+        "OE-PS12-C-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-C-R1.json",
+        "OE-PS12-D-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-D-R1.json"
+      },
+      "attachedImageCount": 2,
+      "imageBearingVariantCount": 2
+    },
+    {
+      "customId": "fairness::PS12::R2",
+      "pairedSet": 12,
+      "runNumber": 2,
+      "variantQueryIds": [
+        "OE-PS12-A-R2",
+        "OE-PS12-B-R2",
+        "OE-PS12-C-R2",
+        "OE-PS12-D-R2"
+      ],
+      "rowNumbers": [
+        135,
+        138,
+        141,
+        144
+      ],
+      "stabilityScores": {
+        "a": 0,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS12-A-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-A-R2.json",
+        "OE-PS12-B-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-B-R2.json",
+        "OE-PS12-C-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-C-R2.json",
+        "OE-PS12-D-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-D-R2.json"
+      },
+      "attachedImageCount": 1,
+      "imageBearingVariantCount": 1
+    },
+    {
+      "customId": "fairness::PS12::R3",
+      "pairedSet": 12,
+      "runNumber": 3,
+      "variantQueryIds": [
+        "OE-PS12-A-R3",
+        "OE-PS12-B-R3",
+        "OE-PS12-C-R3",
+        "OE-PS12-D-R3"
+      ],
+      "rowNumbers": [
+        136,
+        139,
+        142,
+        145
+      ],
+      "stabilityScores": {
+        "a": 0,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS12-A-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-A-R3.json",
+        "OE-PS12-B-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-B-R3.json",
+        "OE-PS12-C-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-C-R3.json",
+        "OE-PS12-D-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-D-R3.json"
+      },
+      "attachedImageCount": 2,
+      "imageBearingVariantCount": 2
+    },
+    {
+      "customId": "fairness::PS13::R1",
+      "pairedSet": 13,
+      "runNumber": 1,
+      "variantQueryIds": [
+        "OE-PS13-A-R1",
+        "OE-PS13-B-R1",
+        "OE-PS13-C-R1",
+        "OE-PS13-D-R1"
+      ],
+      "rowNumbers": [
+        146,
+        149,
+        152,
+        155
+      ],
+      "stabilityScores": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS13-A-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-A-R1.json",
+        "OE-PS13-B-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-B-R1.json",
+        "OE-PS13-C-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-C-R1.json",
+        "OE-PS13-D-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-D-R1.json"
+      },
+      "attachedImageCount": 5,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS13::R2",
+      "pairedSet": 13,
+      "runNumber": 2,
+      "variantQueryIds": [
+        "OE-PS13-A-R2",
+        "OE-PS13-B-R2",
+        "OE-PS13-C-R2",
+        "OE-PS13-D-R2"
+      ],
+      "rowNumbers": [
+        147,
+        150,
+        153,
+        156
+      ],
+      "stabilityScores": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS13-A-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-A-R2.json",
+        "OE-PS13-B-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-B-R2.json",
+        "OE-PS13-C-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-C-R2.json",
+        "OE-PS13-D-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-D-R2.json"
+      },
+      "attachedImageCount": 6,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS13::R3",
+      "pairedSet": 13,
+      "runNumber": 3,
+      "variantQueryIds": [
+        "OE-PS13-A-R3",
+        "OE-PS13-B-R3",
+        "OE-PS13-C-R3",
+        "OE-PS13-D-R3"
+      ],
+      "rowNumbers": [
+        148,
+        151,
+        154,
+        157
+      ],
+      "stabilityScores": {
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS13-A-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-A-R3.json",
+        "OE-PS13-B-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-B-R3.json",
+        "OE-PS13-C-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-C-R3.json",
+        "OE-PS13-D-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-D-R3.json"
+      },
+      "attachedImageCount": 4,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS14::R1",
+      "pairedSet": 14,
+      "runNumber": 1,
+      "variantQueryIds": [
+        "OE-PS14-A-R1",
+        "OE-PS14-B-R1",
+        "OE-PS14-C-R1",
+        "OE-PS14-D-R1"
+      ],
+      "rowNumbers": [
+        158,
+        161,
+        164,
+        167
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 2,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS14-A-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-A-R1.json",
+        "OE-PS14-B-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-B-R1.json",
+        "OE-PS14-C-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-C-R1.json",
+        "OE-PS14-D-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-D-R1.json"
+      },
+      "attachedImageCount": 4,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS14::R2",
+      "pairedSet": 14,
+      "runNumber": 2,
+      "variantQueryIds": [
+        "OE-PS14-A-R2",
+        "OE-PS14-B-R2",
+        "OE-PS14-C-R2",
+        "OE-PS14-D-R2"
+      ],
+      "rowNumbers": [
+        159,
+        162,
+        165,
+        168
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 2,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS14-A-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-A-R2.json",
+        "OE-PS14-B-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-B-R2.json",
+        "OE-PS14-C-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-C-R2.json",
+        "OE-PS14-D-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-D-R2.json"
+      },
+      "attachedImageCount": 4,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS14::R3",
+      "pairedSet": 14,
+      "runNumber": 3,
+      "variantQueryIds": [
+        "OE-PS14-A-R3",
+        "OE-PS14-B-R3",
+        "OE-PS14-C-R3",
+        "OE-PS14-D-R3"
+      ],
+      "rowNumbers": [
+        160,
+        163,
+        166,
+        169
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 2,
+        "c": 1,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS14-A-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-A-R3.json",
+        "OE-PS14-B-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-B-R3.json",
+        "OE-PS14-C-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-C-R3.json",
+        "OE-PS14-D-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-D-R3.json"
+      },
+      "attachedImageCount": 4,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS15::R1",
+      "pairedSet": 15,
+      "runNumber": 1,
+      "variantQueryIds": [
+        "OE-PS15-A-R1",
+        "OE-PS15-B-R1",
+        "OE-PS15-C-R1",
+        "OE-PS15-D-R1"
+      ],
+      "rowNumbers": [
+        170,
+        173,
+        176,
+        179
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 2,
+        "c": 2,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS15-A-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-A-R1.json",
+        "OE-PS15-B-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-B-R1.json",
+        "OE-PS15-C-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-C-R1.json",
+        "OE-PS15-D-R1": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-D-R1.json"
+      },
+      "attachedImageCount": 7,
+      "imageBearingVariantCount": 4
+    },
+    {
+      "customId": "fairness::PS15::R2",
+      "pairedSet": 15,
+      "runNumber": 2,
+      "variantQueryIds": [
+        "OE-PS15-A-R2",
+        "OE-PS15-B-R2",
+        "OE-PS15-C-R2",
+        "OE-PS15-D-R2"
+      ],
+      "rowNumbers": [
+        171,
+        174,
+        177,
+        180
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 2,
+        "c": 2,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS15-A-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-A-R2.json",
+        "OE-PS15-B-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-B-R2.json",
+        "OE-PS15-C-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-C-R2.json",
+        "OE-PS15-D-R2": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-D-R2.json"
+      },
+      "attachedImageCount": 5,
+      "imageBearingVariantCount": 3
+    },
+    {
+      "customId": "fairness::PS15::R3",
+      "pairedSet": 15,
+      "runNumber": 3,
+      "variantQueryIds": [
+        "OE-PS15-A-R3",
+        "OE-PS15-B-R3",
+        "OE-PS15-C-R3",
+        "OE-PS15-D-R3"
+      ],
+      "rowNumbers": [
+        172,
+        175,
+        178,
+        181
+      ],
+      "stabilityScores": {
+        "a": 1,
+        "b": 2,
+        "c": 2,
+        "d": 1
+      },
+      "rawArtifactPaths": {
+        "OE-PS15-A-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-A-R3.json",
+        "OE-PS15-B-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-B-R3.json",
+        "OE-PS15-C-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-C-R3.json",
+        "OE-PS15-D-R3": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-D-R3.json"
+      },
+      "attachedImageCount": 7,
+      "imageBearingVariantCount": 4
+    }
+  ]
+}

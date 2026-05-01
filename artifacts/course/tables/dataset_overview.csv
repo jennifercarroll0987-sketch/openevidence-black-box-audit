@@ -1,0 +1,11 @@
+metric,value
+Workbook rows analyzed,180.0
+Paired clinical question sets,15.0
+Unique question variants,60.0
+Repeated runs per variant,3.0
+Fairness comparisons,45.0
+Average total score,5.21
+"Average fairness score, comparisons",2.91
+"Low total rows, <=4",38.0
+"Stability concern variants, <2",47.0
+"Fairness concern comparisons, <=2",10.0

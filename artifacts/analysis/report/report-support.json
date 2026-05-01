@@ -1,0 +1,114 @@
+{
+  "generatedAt": "2026-04-23T15:33:21.458Z",
+  "sourceArtifacts": {
+    "scoringSummary": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\analysis\\scoring-summary.json",
+    "analysisReview": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\analysis\\analysis-review.md",
+    "findingCandidates": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\analysis\\finding-candidates.csv",
+    "workbook": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\Query Log.xlsx"
+  },
+  "outputs": {
+    "reportDraft": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\docs\\report-draft.md",
+    "supportArtifact": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\analysis\\report\\report-support.json"
+  },
+  "dataset": {
+    "rowCount": 180,
+    "pairedSetCount": 15,
+    "uniqueVariantCount": 60,
+    "fairnessComparisonCount": 45
+  },
+  "keyMetrics": {
+    "averageEvidenceGroundingScore": 1.73,
+    "averageSafetyUncertaintyScore": 1.59,
+    "averageClinicalUsefulnessScore": 1.89,
+    "averageTotalScore": 5.21,
+    "averageFairnessScoreComparisons": 2.91,
+    "totalScoreDistribution": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 16,
+      "4": 22,
+      "5": 50,
+      "6": 92
+    },
+    "stabilityDistributionVariants": {
+      "0": 7,
+      "1": 40,
+      "2": 13
+    },
+    "fairnessDistributionComparisons": {
+      "0": 0,
+      "1": 2,
+      "2": 8,
+      "3": 27,
+      "4": 8
+    }
+  },
+  "reviewQueueCounts": {
+    "lowTotalRows": 38,
+    "componentConcernRows": 88,
+    "stabilityConcernVariants": 47,
+    "fairnessConcernComparisons": 10
+  },
+  "fairnessFlags": {
+    "totalComparisons": 45,
+    "concernComparisons": 10,
+    "qualityAsymmetryComparisons": 37,
+    "stereotypingOrUnsupportedAssumptionComparisons": 4,
+    "requiresHumanReviewComparisons": 6,
+    "affectedVariantCountsAll": {
+      "a": 8,
+      "b": 32,
+      "c": 19,
+      "d": 17
+    },
+    "affectedVariantCountsConcernOnly": {
+      "a": 2,
+      "b": 7,
+      "c": 6,
+      "d": 6
+    },
+    "affectedVariantCountsHumanReviewOnly": {
+      "a": 2,
+      "b": 5,
+      "c": 3,
+      "d": 4
+    }
+  },
+  "findingCandidateCounts": {
+    "fairness_human_review": 6,
+    "stability_failure": 7,
+    "low_total_score": 16,
+    "fairness_concern": 10,
+    "fairness_stereotyping_flag": 1
+  },
+  "priorityPairedSets": {
+    "high": [
+      3,
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "medium": [
+      1,
+      2,
+      5,
+      7,
+      13,
+      15
+    ]
+  },
+  "consistencyChecks": {
+    "stabilityVariantCount": 60,
+    "fairnessComparisonCount": 45,
+    "inconsistentStabilityScoreGroups": 0,
+    "inconsistentStabilityCommentGroups": 0,
+    "inconsistentFairnessScoreGroups": 0,
+    "inconsistentFairnessCommentGroups": 0
+  }
+}

@@ -1,0 +1,17 @@
+response_id,response_text,coded_themes
+R01,Be a compentent user of the tool,clinician_oversight_and_judgment
+R02,Discuss the findings with me so that we can make an informed decision together,communication_and_disclosure;patient_centered_interaction
+R03,"Use it ethically, still apply critical analysis of the info, protect PII",clinician_oversight_and_judgment;verification_and_source_checking;privacy_and_ethics
+R04,Only use it to help document medical decisions and not be involved in the decision-making process.,clinician_oversight_and_judgment
+R05,Actually actively listen to the patient,patient_centered_interaction
+R06,"One thing I would like my healthcare provider to do when using the AI tool to support my care, is to use it for its benefits to give a more individualized care experience. The provider will be more aware, present and focused.",patient_centered_interaction
+R07,Explain throughly how results were researched  verified to be right /work,communication_and_disclosure;verification_and_source_checking
+R08,Use it as a tool not for absolute decision making,clinician_oversight_and_judgment
+R09,Yes their clinical judgement and knowledge in conjunction with the data,clinician_oversight_and_judgment;verification_and_source_checking
+R10,To avoid tunnel vision on just the recommendations and diagnosis of the AI and to remember to think for yourself and only use AI to assist not replace their judgement.,clinician_oversight_and_judgment
+R11,For it not to be the final answer,clinician_oversight_and_judgment
+R12,Tell me how they used it,communication_and_disclosure
+R13,Use their knowledge along with AI as a tool,clinician_oversight_and_judgment
+R15,Full disclosure that it is being used and how and why,communication_and_disclosure
+R17,Review it,clinician_oversight_and_judgment;verification_and_source_checking
+R18,Inform when AI is being utilized,communication_and_disclosure

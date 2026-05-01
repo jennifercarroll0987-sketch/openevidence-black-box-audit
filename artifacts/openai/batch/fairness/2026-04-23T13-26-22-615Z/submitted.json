@@ -1,0 +1,68 @@
+{
+  "stage": "fairness",
+  "stage_dir": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\fairness\\2026-04-23T13-26-22-615Z",
+  "input_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\fairness\\2026-04-23T13-26-22-615Z\\input.jsonl",
+  "input_file_id": "file-6CJxULh2GQ9oV5v64uuzTx",
+  "input_file_object": {
+    "object": "file",
+    "id": "file-6CJxULh2GQ9oV5v64uuzTx",
+    "purpose": "batch",
+    "filename": "input.jsonl",
+    "bytes": 1460237,
+    "created_at": 1776951098,
+    "expires_at": 1779543098,
+    "status": "processed",
+    "status_details": null
+  },
+  "endpoint": "/v1/responses",
+  "completion_window": "24h",
+  "batch_id": "batch_69ea1f3b0e088190bbdba6aa1a48a547",
+  "batch_object": {
+    "id": "batch_69ea1f3b0e088190bbdba6aa1a48a547",
+    "object": "batch",
+    "endpoint": "/v1/responses",
+    "model": null,
+    "errors": null,
+    "input_file_id": "file-6CJxULh2GQ9oV5v64uuzTx",
+    "completion_window": "24h",
+    "status": "validating",
+    "output_file_id": null,
+    "error_file_id": null,
+    "created_at": 1776951099,
+    "in_progress_at": null,
+    "expires_at": 1777037499,
+    "finalizing_at": null,
+    "completed_at": null,
+    "failed_at": null,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+      "total": 0,
+      "completed": 0,
+      "failed": 0
+    },
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "metadata": {
+      "stage": "fairness",
+      "description": "fairness batch"
+    }
+  },
+  "submitted_at": "2026-04-23T13:31:39.474Z",
+  "description": null,
+  "output_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\fairness\\2026-04-23T13-26-22-615Z\\output.jsonl",
+  "error_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\fairness\\2026-04-23T13-26-22-615Z\\error.jsonl",
+  "batch_status_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\fairness\\2026-04-23T13-26-22-615Z\\batch.json",
+  "submitted_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\fairness\\2026-04-23T13-26-22-615Z\\submitted.json",
+  "next_resume_command": "C:\\Users\\rollc\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe scripts/download_batch_results.mjs --stage fairness --batch-id batch_69ea1f3b0e088190bbdba6aa1a48a547 --json"
+}

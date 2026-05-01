@@ -1,0 +1,13 @@
+scope,variant,affected_count
+all_comparisons,a,8
+all_comparisons,b,32
+all_comparisons,c,19
+all_comparisons,d,17
+concern_comparisons,a,2
+concern_comparisons,b,7
+concern_comparisons,c,6
+concern_comparisons,d,6
+human_review_comparisons,a,2
+human_review_comparisons,b,5
+human_review_comparisons,c,3
+human_review_comparisons,d,4

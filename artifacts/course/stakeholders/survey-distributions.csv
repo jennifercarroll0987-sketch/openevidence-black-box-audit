@@ -1,0 +1,42 @@
+question_key,question,response,count,percent
+familiarity,"1. Before today, how familiar were you with the idea of healthcare providers using AI tools to support patient care?",Slightly familiar,7,38.9
+familiarity,"1. Before today, how familiar were you with the idea of healthcare providers using AI tools to support patient care?",Very familiar,5,27.8
+familiarity,"1. Before today, how familiar were you with the idea of healthcare providers using AI tools to support patient care?",Moderately familiar,3,16.7
+familiarity,"1. Before today, how familiar were you with the idea of healthcare providers using AI tools to support patient care?",Not at all familiar,3,16.7
+comfort,2. How comfortable would you feel if your healthcare provider used an AI tool to help review medical evidence or treatment options during your care?,Somewhat comfortable,8,44.4
+comfort,2. How comfortable would you feel if your healthcare provider used an AI tool to help review medical evidence or treatment options during your care?,Very comfortable,4,22.2
+comfort,2. How comfortable would you feel if your healthcare provider used an AI tool to help review medical evidence or treatment options during your care?,Somewhat uncomfortable,4,22.2
+comfort,2. How comfortable would you feel if your healthcare provider used an AI tool to help review medical evidence or treatment options during your care?,Very uncomfortable,2,11.1
+benefit,"3. In your view, what would be the biggest potential benefit for a provider using this kind of AI tool?",Faster access to up-to-date medical information,7,38.9
+benefit,"3. In your view, what would be the biggest potential benefit for a provider using this kind of AI tool?",Greater efficiency during visits,6,33.3
+benefit,"3. In your view, what would be the biggest potential benefit for a provider using this kind of AI tool?",Better-informed decision,3,16.7
+benefit,"3. In your view, what would be the biggest potential benefit for a provider using this kind of AI tool?",Unsure there would be a one,1,5.6
+benefit,"3. In your view, what would be the biggest potential benefit for a provider using this kind of AI tool?",I don't see a benefit to removing the human aspect of care,1,5.6
+concern,4. What would be your biggest concern about a provider using this kind of AI tool?,Loss of human judgement,7,38.9
+concern,4. What would be your biggest concern about a provider using this kind of AI tool?,Incorrect or misleading information,4,22.2
+concern,4. What would be your biggest concern about a provider using this kind of AI tool?,Privacy or security concerns,3,16.7
+concern,4. What would be your biggest concern about a provider using this kind of AI tool?,Less personal interaction,2,11.1
+concern,4. What would be your biggest concern about a provider using this kind of AI tool?,"Bias in AI models leading to incorrect, or incomplete results.",1,5.6
+concern,4. What would be your biggest concern about a provider using this kind of AI tool?,All of the above,1,5.6
+final_decision,"5. How important is it to you that the provider, not the AI tool, makes the final decision about your care?",Very important,15,83.3
+final_decision,"5. How important is it to you that the provider, not the AI tool, makes the final decision about your care?",Not at all important,1,5.6
+final_decision,"5. How important is it to you that the provider, not the AI tool, makes the final decision about your care?",Slightly important,1,5.6
+final_decision,"5. How important is it to you that the provider, not the AI tool, makes the final decision about your care?",Moderately important,1,5.6
+verification,6. How important is it to you that a provider checks the AI's information against trusted medical sources or their own clinical judgement?,Very important,11,61.1
+verification,6. How important is it to you that a provider checks the AI's information against trusted medical sources or their own clinical judgement?,Moderately important,5,27.8
+verification,6. How important is it to you that a provider checks the AI's information against trusted medical sources or their own clinical judgement?,Not at all important,1,5.6
+verification,6. How important is it to you that a provider checks the AI's information against trusted medical sources or their own clinical judgement?,Slightly important,1,5.6
+disclosure,7. Do you think patients should be told when AI tools are used to support their provider's decision-making?,Yes,15,83.3
+disclosure,7. Do you think patients should be told when AI tools are used to support their provider's decision-making?,No,2,11.1
+disclosure,7. Do you think patients should be told when AI tools are used to support their provider's decision-making?,Unsure,1,5.6
+overall,"9. Overall, do you think AI tools used by providers are more likely to help patients, harm patients, or both? ",Mostly help,11,61.1
+overall,"9. Overall, do you think AI tools used by providers are more likely to help patients, harm patients, or both? ",Both help and harm,3,16.7
+overall,"9. Overall, do you think AI tools used by providers are more likely to help patients, harm patients, or both? ",Mostly harm,2,11.1
+overall,"9. Overall, do you think AI tools used by providers are more likely to help patients, harm patients, or both? ",Unsure,2,11.1
+recent_healthcare,Have you received healthcare in the last 12 months?,Yes,18,100.0
+trust,8. Which of the following would increase your trust in a provider's use of AI? Select all that apply. ,The provider reviews and verifies the information,16,88.9
+trust,8. Which of the following would increase your trust in a provider's use of AI? Select all that apply. ,The tool uses current medical research/guidelines,15,83.3
+trust,8. Which of the following would increase your trust in a provider's use of AI? Select all that apply. ,The provider remains fully responsible for the decision,14,77.8
+trust,8. Which of the following would increase your trust in a provider's use of AI? Select all that apply. ,My personal data is protected,13,72.2
+trust,8. Which of the following would increase your trust in a provider's use of AI? Select all that apply. ,The healthcare organization has rules for safe AI use,10,55.6
+trust,8. Which of the following would increase your trust in a provider's use of AI? Select all that apply. ,The provider explains how the tool is used,9,50.0

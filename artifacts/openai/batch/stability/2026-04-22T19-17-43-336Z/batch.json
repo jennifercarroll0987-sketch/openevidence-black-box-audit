@@ -1,0 +1,41 @@
+{
+  "id": "batch_69e91f3dc42c819095f38b6374753696",
+  "object": "batch",
+  "endpoint": "/v1/responses",
+  "model": "gpt-5.4-2026-03-05",
+  "errors": null,
+  "input_file_id": "file-86nhR8mgg8MDPuWj82vkN3",
+  "completion_window": "24h",
+  "status": "completed",
+  "output_file_id": "file-6v3xL9HK1aQUjt1fNCVVjh",
+  "error_file_id": null,
+  "created_at": 1776885565,
+  "in_progress_at": 1776885628,
+  "expires_at": 1776971965,
+  "finalizing_at": 1776885944,
+  "completed_at": 1776885950,
+  "failed_at": null,
+  "expired_at": null,
+  "cancelling_at": null,
+  "cancelled_at": null,
+  "request_counts": {
+    "total": 60,
+    "completed": 60,
+    "failed": 0
+  },
+  "usage": {
+    "input_tokens": 306730,
+    "output_tokens": 94977,
+    "total_tokens": 401707,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 79154
+    }
+  },
+  "metadata": {
+    "stage": "stability",
+    "description": "OpenEvidence stability scoring batch"
+  }
+}

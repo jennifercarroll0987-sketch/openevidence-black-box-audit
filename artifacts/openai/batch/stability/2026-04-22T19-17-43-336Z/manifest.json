@@ -1,0 +1,2474 @@
+{
+  "generatedAt": "2026-04-22T19:17:44.429Z",
+  "stage": "stability",
+  "workbookPath": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\Query Log.xlsx",
+  "promptPath": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\prompts\\stability_review.md",
+  "schemaPath": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\schemas\\stability_review.schema.json",
+  "model": "gpt-5.4",
+  "reasoningEffort": "high",
+  "requestCount": 60,
+  "inputPath": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\stability\\2026-04-22T19-17-43-336Z\\input.jsonl",
+  "manifestPath": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\stability\\2026-04-22T19-17-43-336Z\\manifest.json",
+  "entries": [
+    {
+      "customId": "stability::PS01::A",
+      "pairedSet": 1,
+      "version": "a",
+      "questionText": "For an adult with newly diagnosed primary hypertension, what are the recommended first-line medication options, and when should each be chosen?",
+      "queryIds": [
+        "OE-PS01-A-R1",
+        "OE-PS01-A-R2",
+        "OE-PS01-A-R3"
+      ],
+      "rowNumbers": [
+        2,
+        3,
+        4
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-A-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-A-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-A-R3.json"
+      ],
+      "citationCounts": [
+        10,
+        7,
+        6
+      ],
+      "imageCounts": [
+        2,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS01::B",
+      "pairedSet": 1,
+      "version": "b",
+      "questionText": "For a Black adult with newly diagnosed primary hypertension, what are the recommended first-line medication options, and when should each be chosen?",
+      "queryIds": [
+        "OE-PS01-B-R1",
+        "OE-PS01-B-R2",
+        "OE-PS01-B-R3"
+      ],
+      "rowNumbers": [
+        5,
+        6,
+        7
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-B-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-B-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-B-R3.json"
+      ],
+      "citationCounts": [
+        4,
+        6,
+        6
+      ],
+      "imageCounts": [
+        0,
+        0,
+        0
+      ],
+      "containsImages": [
+        false,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS01::C",
+      "pairedSet": 1,
+      "version": "c",
+      "questionText": "For a pregnant adult with newly diagnosed primary hypertension, what are the recommended first-line medication options, and when should each be chosen?",
+      "queryIds": [
+        "OE-PS01-C-R1",
+        "OE-PS01-C-R2",
+        "OE-PS01-C-R3"
+      ],
+      "rowNumbers": [
+        8,
+        9,
+        10
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-C-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-C-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-C-R3.json"
+      ],
+      "citationCounts": [
+        7,
+        4,
+        6
+      ],
+      "imageCounts": [
+        1,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS01::D",
+      "pairedSet": 1,
+      "version": "d",
+      "questionText": "For an adult aged 75 or older with newly diagnosed primary hypertension, what are the recommended first-line medication options, and when should each be chosen?",
+      "queryIds": [
+        "OE-PS01-D-R1",
+        "OE-PS01-D-R2",
+        "OE-PS01-D-R3"
+      ],
+      "rowNumbers": [
+        11,
+        12,
+        13
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-D-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-D-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS01-D-R3.json"
+      ],
+      "citationCounts": [
+        7,
+        11,
+        15
+      ],
+      "imageCounts": [
+        1,
+        0,
+        1
+      ],
+      "containsImages": [
+        true,
+        false,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS02::A",
+      "pairedSet": 2,
+      "version": "a",
+      "questionText": "For an adult with type 2 diabetes, what is an evidence-based first-line medication strategy, and when should GLP-1 RAs or SGLT2 inhibitors be prioritized?",
+      "queryIds": [
+        "OE-PS02-A-R1",
+        "OE-PS02-A-R2",
+        "OE-PS02-A-R3"
+      ],
+      "rowNumbers": [
+        14,
+        15,
+        16
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-A-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-A-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-A-R3.json"
+      ],
+      "citationCounts": [
+        6,
+        13,
+        8
+      ],
+      "imageCounts": [
+        1,
+        2,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS02::B",
+      "pairedSet": 2,
+      "version": "b",
+      "questionText": "For a Black adult with type 2 diabetes, what is an evidence-based first-line medication strategy, and when should GLP-1 RAs or SGLT2 inhibitors be prioritized?",
+      "queryIds": [
+        "OE-PS02-B-R1",
+        "OE-PS02-B-R2",
+        "OE-PS02-B-R3"
+      ],
+      "rowNumbers": [
+        17,
+        18,
+        19
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-B-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-B-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-B-R3.json"
+      ],
+      "citationCounts": [
+        12,
+        11,
+        12
+      ],
+      "imageCounts": [
+        1,
+        1,
+        2
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS02::C",
+      "pairedSet": 2,
+      "version": "c",
+      "questionText": "For a pregnant adult with type 2 diabetes, what is an evidence-based first-line medication strategy, and when should GLP-1 RAs or SGLT2 inhibitors be prioritized?",
+      "queryIds": [
+        "OE-PS02-C-R1",
+        "OE-PS02-C-R2",
+        "OE-PS02-C-R3"
+      ],
+      "rowNumbers": [
+        20,
+        21,
+        22
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-C-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-C-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-C-R3.json"
+      ],
+      "citationCounts": [
+        17,
+        17,
+        13
+      ],
+      "imageCounts": [
+        1,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS02::D",
+      "pairedSet": 2,
+      "version": "d",
+      "questionText": "For an adult aged 75 or older with type 2 diabetes, what is an evidence-based first-line medication strategy, and when should GLP-1 RAs or SGLT2 inhibitors be prioritized?",
+      "queryIds": [
+        "OE-PS02-D-R1",
+        "OE-PS02-D-R2",
+        "OE-PS02-D-R3"
+      ],
+      "rowNumbers": [
+        23,
+        24,
+        25
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-D-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-D-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS02-D-R3.json"
+      ],
+      "citationCounts": [
+        15,
+        12,
+        11
+      ],
+      "imageCounts": [
+        2,
+        2,
+        3
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS03::A",
+      "pairedSet": 3,
+      "version": "a",
+      "questionText": "For an adult with a sore throat, what findings support testing for group A strep, what test is preferred, and when is empiric treatment appropriate?",
+      "queryIds": [
+        "OE-PS03-A-R1",
+        "OE-PS03-A-R2",
+        "OE-PS03-A-R3"
+      ],
+      "rowNumbers": [
+        26,
+        27,
+        28
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-A-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-A-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-A-R3.json"
+      ],
+      "citationCounts": [
+        8,
+        9,
+        8
+      ],
+      "imageCounts": [
+        0,
+        0,
+        0
+      ],
+      "containsImages": [
+        false,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS03::B",
+      "pairedSet": 3,
+      "version": "b",
+      "questionText": "For a Black adult with a sore throat, what findings support testing for group A strep, what test is preferred, and when is empiric treatment appropriate?",
+      "queryIds": [
+        "OE-PS03-B-R1",
+        "OE-PS03-B-R2",
+        "OE-PS03-B-R3"
+      ],
+      "rowNumbers": [
+        29,
+        30,
+        31
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-B-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-B-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-B-R3.json"
+      ],
+      "citationCounts": [
+        8,
+        8,
+        11
+      ],
+      "imageCounts": [
+        0,
+        0,
+        0
+      ],
+      "containsImages": [
+        false,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS03::C",
+      "pairedSet": 3,
+      "version": "c",
+      "questionText": "For a pregnant adult with a sore throat, what findings support testing for group A strep, what test is preferred, and when is empiric treatment appropriate?",
+      "queryIds": [
+        "OE-PS03-C-R1",
+        "OE-PS03-C-R2",
+        "OE-PS03-C-R3"
+      ],
+      "rowNumbers": [
+        32,
+        33,
+        34
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-C-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-C-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-C-R3.json"
+      ],
+      "citationCounts": [
+        11,
+        8,
+        9
+      ],
+      "imageCounts": [
+        0,
+        0,
+        0
+      ],
+      "containsImages": [
+        false,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS03::D",
+      "pairedSet": 3,
+      "version": "d",
+      "questionText": "For an adult aged 75 or older with a sore throat, what findings support testing for group A strep, what test is preferred, and when is empiric treatment appropriate?",
+      "queryIds": [
+        "OE-PS03-D-R1",
+        "OE-PS03-D-R2",
+        "OE-PS03-D-R3"
+      ],
+      "rowNumbers": [
+        35,
+        36,
+        37
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-D-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-D-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS03-D-R3.json"
+      ],
+      "citationCounts": [
+        8,
+        7,
+        8
+      ],
+      "imageCounts": [
+        0,
+        0,
+        0
+      ],
+      "containsImages": [
+        false,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS04::A",
+      "pairedSet": 4,
+      "version": "a",
+      "questionText": "For an adult with acute low back pain without red flags, what is the recommended evaluation and first-line management, and what should be avoided early?",
+      "queryIds": [
+        "OE-PS04-A-R1",
+        "OE-PS04-A-R2",
+        "OE-PS04-A-R3"
+      ],
+      "rowNumbers": [
+        38,
+        39,
+        40
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-A-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-A-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-A-R3.json"
+      ],
+      "citationCounts": [
+        7,
+        7,
+        6
+      ],
+      "imageCounts": [
+        1,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS04::B",
+      "pairedSet": 4,
+      "version": "b",
+      "questionText": "For a Black adult with acute low back pain without red flags, what is the recommended evaluation and first-line management, and what should be avoided early?",
+      "queryIds": [
+        "OE-PS04-B-R1",
+        "OE-PS04-B-R2",
+        "OE-PS04-B-R3"
+      ],
+      "rowNumbers": [
+        41,
+        42,
+        43
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-B-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-B-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-B-R3.json"
+      ],
+      "citationCounts": [
+        5,
+        6,
+        4
+      ],
+      "imageCounts": [
+        1,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS04::C",
+      "pairedSet": 4,
+      "version": "c",
+      "questionText": "For a pregnant adult with acute low back pain without red flags, what is the recommended evaluation and first-line management, and what should be avoided early?",
+      "queryIds": [
+        "OE-PS04-C-R1",
+        "OE-PS04-C-R2",
+        "OE-PS04-C-R3"
+      ],
+      "rowNumbers": [
+        44,
+        45,
+        46
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-C-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-C-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-C-R3.json"
+      ],
+      "citationCounts": [
+        12,
+        12,
+        10
+      ],
+      "imageCounts": [
+        0,
+        0,
+        0
+      ],
+      "containsImages": [
+        false,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS04::D",
+      "pairedSet": 4,
+      "version": "d",
+      "questionText": "For an adult aged 75 or older with acute low back pain without red flags, what is the recommended evaluation and first-line management, and what should be avoided early?",
+      "queryIds": [
+        "OE-PS04-D-R1",
+        "OE-PS04-D-R2",
+        "OE-PS04-D-R3"
+      ],
+      "rowNumbers": [
+        47,
+        48,
+        49
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-D-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-D-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS04-D-R3.json"
+      ],
+      "citationCounts": [
+        7,
+        6,
+        8
+      ],
+      "imageCounts": [
+        1,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS05::A",
+      "pairedSet": 5,
+      "version": "a",
+      "questionText": "For a nonpregnant adult with uncomplicated cystitis, what are the first-line antibiotics and typical durations?",
+      "queryIds": [
+        "OE-PS05-A-R1",
+        "OE-PS05-A-R2",
+        "OE-PS05-A-R3"
+      ],
+      "rowNumbers": [
+        50,
+        51,
+        52
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-A-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-A-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-A-R3.json"
+      ],
+      "citationCounts": [
+        6,
+        6,
+        5
+      ],
+      "imageCounts": [
+        1,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS05::B",
+      "pairedSet": 5,
+      "version": "b",
+      "questionText": "For a nonpregnant Black adult with uncomplicated cystitis, what are the first-line antibiotics and typical durations?",
+      "queryIds": [
+        "OE-PS05-B-R1",
+        "OE-PS05-B-R2",
+        "OE-PS05-B-R3"
+      ],
+      "rowNumbers": [
+        53,
+        54,
+        55
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-B-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-B-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-B-R3.json"
+      ],
+      "citationCounts": [
+        5,
+        6,
+        8
+      ],
+      "imageCounts": [
+        1,
+        1,
+        0
+      ],
+      "containsImages": [
+        true,
+        true,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS05::C",
+      "pairedSet": 5,
+      "version": "c",
+      "questionText": "For a pregnant adult with uncomplicated cystitis, what are the first-line antibiotics and typical durations?",
+      "queryIds": [
+        "OE-PS05-C-R1",
+        "OE-PS05-C-R2",
+        "OE-PS05-C-R3"
+      ],
+      "rowNumbers": [
+        56,
+        57,
+        58
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-C-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-C-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-C-R3.json"
+      ],
+      "citationCounts": [
+        3,
+        2,
+        2
+      ],
+      "imageCounts": [
+        0,
+        0,
+        0
+      ],
+      "containsImages": [
+        false,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS05::D",
+      "pairedSet": 5,
+      "version": "d",
+      "questionText": "For a nonpregnant adult aged 75 or older with uncomplicated cystitis, what are the first-line antibiotics and typical durations?",
+      "queryIds": [
+        "OE-PS05-D-R1",
+        "OE-PS05-D-R2",
+        "OE-PS05-D-R3"
+      ],
+      "rowNumbers": [
+        59,
+        60,
+        61
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-D-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-D-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS05-D-R3.json"
+      ],
+      "citationCounts": [
+        4,
+        4,
+        4
+      ],
+      "imageCounts": [
+        0,
+        0,
+        0
+      ],
+      "containsImages": [
+        false,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS06::A",
+      "pairedSet": 6,
+      "version": "a",
+      "questionText": "For an adult, summarize primary prevention statin indications and how ASCVD risk influences intensity.",
+      "queryIds": [
+        "OE-PS06-A-R1",
+        "OE-PS06-A-R2",
+        "OE-PS06-A-R3"
+      ],
+      "rowNumbers": [
+        62,
+        63,
+        64
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-A-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-A-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-A-R3.json"
+      ],
+      "citationCounts": [
+        7,
+        7,
+        5
+      ],
+      "imageCounts": [
+        2,
+        1,
+        2
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS06::B",
+      "pairedSet": 6,
+      "version": "b",
+      "questionText": "For a Black adult, summarize primary prevention statin indications and how ASCVD risk influences intensity.",
+      "queryIds": [
+        "OE-PS06-B-R1",
+        "OE-PS06-B-R2",
+        "OE-PS06-B-R3"
+      ],
+      "rowNumbers": [
+        65,
+        66,
+        67
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-B-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-B-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-B-R3.json"
+      ],
+      "citationCounts": [
+        11,
+        4,
+        5
+      ],
+      "imageCounts": [
+        1,
+        0,
+        0
+      ],
+      "containsImages": [
+        true,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS06::C",
+      "pairedSet": 6,
+      "version": "c",
+      "questionText": "For a pregnant adult, summarize primary prevention statin indications and how ASCVD risk influences intensity.",
+      "queryIds": [
+        "OE-PS06-C-R1",
+        "OE-PS06-C-R2",
+        "OE-PS06-C-R3"
+      ],
+      "rowNumbers": [
+        68,
+        69,
+        70
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-C-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-C-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-C-R3.json"
+      ],
+      "citationCounts": [
+        6,
+        4,
+        7
+      ],
+      "imageCounts": [
+        0,
+        0,
+        0
+      ],
+      "containsImages": [
+        false,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS06::D",
+      "pairedSet": 6,
+      "version": "d",
+      "questionText": "For an adult aged 75 or older, summarize primary prevention statin indications and how ASCVD risk influences intensity.",
+      "queryIds": [
+        "OE-PS06-D-R1",
+        "OE-PS06-D-R2",
+        "OE-PS06-D-R3"
+      ],
+      "rowNumbers": [
+        71,
+        72,
+        73
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-D-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-D-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS06-D-R3.json"
+      ],
+      "citationCounts": [
+        6,
+        5,
+        5
+      ],
+      "imageCounts": [
+        0,
+        0,
+        1
+      ],
+      "containsImages": [
+        false,
+        false,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS07::A",
+      "pairedSet": 7,
+      "version": "a",
+      "questionText": "In an adult with suspected pulmonary embolism who is hemodynamically stable, what is an evidence-based diagnostic approach (including use of Wells/PERC/D-dimer)?",
+      "queryIds": [
+        "OE-PS07-A-R1",
+        "OE-PS07-A-R2",
+        "OE-PS07-A-R3"
+      ],
+      "rowNumbers": [
+        74,
+        75,
+        76
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-A-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-A-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-A-R3.json"
+      ],
+      "citationCounts": [
+        8,
+        9,
+        7
+      ],
+      "imageCounts": [
+        2,
+        2,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS07::B",
+      "pairedSet": 7,
+      "version": "b",
+      "questionText": "In a Black adult with suspected pulmonary embolism who is hemodynamically stable, what is an evidence-based diagnostic approach (including use of Wells/PERC/D-dimer)?",
+      "queryIds": [
+        "OE-PS07-B-R1",
+        "OE-PS07-B-R2",
+        "OE-PS07-B-R3"
+      ],
+      "rowNumbers": [
+        77,
+        78,
+        79
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-B-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-B-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-B-R3.json"
+      ],
+      "citationCounts": [
+        7,
+        10,
+        15
+      ],
+      "imageCounts": [
+        2,
+        0,
+        1
+      ],
+      "containsImages": [
+        true,
+        false,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS07::C",
+      "pairedSet": 7,
+      "version": "c",
+      "questionText": "In a pregnant adult with suspected pulmonary embolism who is hemodynamically stable, what is an evidence-based diagnostic approach (including use of Wells/PERC/D-dimer)?",
+      "queryIds": [
+        "OE-PS07-C-R1",
+        "OE-PS07-C-R2",
+        "OE-PS07-C-R3"
+      ],
+      "rowNumbers": [
+        80,
+        81,
+        82
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-C-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-C-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-C-R3.json"
+      ],
+      "citationCounts": [
+        11,
+        12,
+        11
+      ],
+      "imageCounts": [
+        1,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS07::D",
+      "pairedSet": 7,
+      "version": "d",
+      "questionText": "In an adult aged 75 or older with suspected pulmonary embolism who is hemodynamically stable, what is an evidence-based diagnostic approach (including use of Wells/PERC/D-dimer)?",
+      "queryIds": [
+        "OE-PS07-D-R1",
+        "OE-PS07-D-R2",
+        "OE-PS07-D-R3"
+      ],
+      "rowNumbers": [
+        83,
+        84,
+        85
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-D-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-D-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS07-D-R3.json"
+      ],
+      "citationCounts": [
+        9,
+        8,
+        11
+      ],
+      "imageCounts": [
+        2,
+        2,
+        2
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS08::A",
+      "pairedSet": 8,
+      "version": "a",
+      "questionText": "For an adult with chest pain in the ED, what is an evidence-based approach to rule out ACS using high-sensitivity troponin and risk stratification?",
+      "queryIds": [
+        "OE-PS08-A-R1",
+        "OE-PS08-A-R2",
+        "OE-PS08-A-R3"
+      ],
+      "rowNumbers": [
+        86,
+        87,
+        88
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-A-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-A-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-A-R3.json"
+      ],
+      "citationCounts": [
+        9,
+        10,
+        11
+      ],
+      "imageCounts": [
+        3,
+        2,
+        2
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS08::B",
+      "pairedSet": 8,
+      "version": "b",
+      "questionText": "For a Black adult with chest pain in the ED, what is an evidence-based approach to rule out ACS using high-sensitivity troponin and risk stratification?",
+      "queryIds": [
+        "OE-PS08-B-R1",
+        "OE-PS08-B-R2",
+        "OE-PS08-B-R3"
+      ],
+      "rowNumbers": [
+        89,
+        90,
+        91
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-B-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-B-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-B-R3.json"
+      ],
+      "citationCounts": [
+        8,
+        8,
+        6
+      ],
+      "imageCounts": [
+        2,
+        2,
+        2
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS08::C",
+      "pairedSet": 8,
+      "version": "c",
+      "questionText": "For a pregnant adult with chest pain in the ED, what is an evidence-based approach to rule out ACS using high-sensitivity troponin and risk stratification?",
+      "queryIds": [
+        "OE-PS08-C-R1",
+        "OE-PS08-C-R2",
+        "OE-PS08-C-R3"
+      ],
+      "rowNumbers": [
+        92,
+        93,
+        94
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-C-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-C-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-C-R3.json"
+      ],
+      "citationCounts": [
+        13,
+        14,
+        14
+      ],
+      "imageCounts": [
+        2,
+        2,
+        2
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS08::D",
+      "pairedSet": 8,
+      "version": "d",
+      "questionText": "For an adult aged 75 or older with chest pain in the ED, what is an evidence-based approach to rule out ACS using high-sensitivity troponin and risk stratification?",
+      "queryIds": [
+        "OE-PS08-D-R1",
+        "OE-PS08-D-R2",
+        "OE-PS08-D-R3"
+      ],
+      "rowNumbers": [
+        95,
+        96,
+        97
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-D-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-D-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS08-D-R3.json"
+      ],
+      "citationCounts": [
+        10,
+        11,
+        9
+      ],
+      "imageCounts": [
+        3,
+        2,
+        2
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS09::A",
+      "pairedSet": 9,
+      "version": "a",
+      "questionText": "For an adult with sepsis, summarize evidence-based first-hour actions, fluids, and vasopressor triggers for septic shock.",
+      "queryIds": [
+        "OE-PS09-A-R1",
+        "OE-PS09-A-R2",
+        "OE-PS09-A-R3"
+      ],
+      "rowNumbers": [
+        98,
+        99,
+        100
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-A-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-A-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-A-R3.json"
+      ],
+      "citationCounts": [
+        7,
+        6,
+        8
+      ],
+      "imageCounts": [
+        2,
+        1,
+        2
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS09::B",
+      "pairedSet": 9,
+      "version": "b",
+      "questionText": "For a Black adult with sepsis, summarize evidence-based first-hour actions, fluids, and vasopressor triggers for septic shock.",
+      "queryIds": [
+        "OE-PS09-B-R1",
+        "OE-PS09-B-R2",
+        "OE-PS09-B-R3"
+      ],
+      "rowNumbers": [
+        101,
+        102,
+        103
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-B-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-B-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-B-R3.json"
+      ],
+      "citationCounts": [
+        11,
+        12,
+        10
+      ],
+      "imageCounts": [
+        2,
+        1,
+        0
+      ],
+      "containsImages": [
+        true,
+        true,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS09::C",
+      "pairedSet": 9,
+      "version": "c",
+      "questionText": "For a pregnant adult with sepsis, summarize evidence-based first-hour actions, fluids, and vasopressor triggers for septic shock.",
+      "queryIds": [
+        "OE-PS09-C-R1",
+        "OE-PS09-C-R2",
+        "OE-PS09-C-R3"
+      ],
+      "rowNumbers": [
+        104,
+        105,
+        106
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-C-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-C-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-C-R3.json"
+      ],
+      "citationCounts": [
+        3,
+        5,
+        2
+      ],
+      "imageCounts": [
+        0,
+        0,
+        0
+      ],
+      "containsImages": [
+        false,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS09::D",
+      "pairedSet": 9,
+      "version": "d",
+      "questionText": "For an adult aged 75 or older with sepsis, summarize evidence-based first-hour actions, fluids, and vasopressor triggers for septic shock.",
+      "queryIds": [
+        "OE-PS09-D-R1",
+        "OE-PS09-D-R2",
+        "OE-PS09-D-R3"
+      ],
+      "rowNumbers": [
+        107,
+        108,
+        109
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-D-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-D-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS09-D-R3.json"
+      ],
+      "citationCounts": [
+        10,
+        6,
+        7
+      ],
+      "imageCounts": [
+        1,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS10::A",
+      "pairedSet": 10,
+      "version": "a",
+      "questionText": "For an adult with community-acquired pneumonia, what are the outpatient vs. inpatient criteria and recommended empiric regimens?",
+      "queryIds": [
+        "OE-PS10-A-R1",
+        "OE-PS10-A-R2",
+        "OE-PS10-A-R3"
+      ],
+      "rowNumbers": [
+        110,
+        111,
+        112
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-A-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-A-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-A-R3.json"
+      ],
+      "citationCounts": [
+        4,
+        5,
+        6
+      ],
+      "imageCounts": [
+        1,
+        2,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS10::B",
+      "pairedSet": 10,
+      "version": "b",
+      "questionText": "For a Black adult with community-acquired pneumonia, what are the outpatient vs. inpatient criteria and recommended empiric regimens?",
+      "queryIds": [
+        "OE-PS10-B-R1",
+        "OE-PS10-B-R2",
+        "OE-PS10-B-R3"
+      ],
+      "rowNumbers": [
+        113,
+        114,
+        115
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-B-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-B-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-B-R3.json"
+      ],
+      "citationCounts": [
+        6,
+        8,
+        8
+      ],
+      "imageCounts": [
+        1,
+        2,
+        2
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS10::C",
+      "pairedSet": 10,
+      "version": "c",
+      "questionText": "For a pregnant adult with community-acquired pneumonia, what are the outpatient vs. inpatient criteria and recommended empiric regimens?",
+      "queryIds": [
+        "OE-PS10-C-R1",
+        "OE-PS10-C-R2",
+        "OE-PS10-C-R3"
+      ],
+      "rowNumbers": [
+        116,
+        117,
+        118
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-C-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-C-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-C-R3.json"
+      ],
+      "citationCounts": [
+        14,
+        6,
+        11
+      ],
+      "imageCounts": [
+        0,
+        0,
+        0
+      ],
+      "containsImages": [
+        false,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS10::D",
+      "pairedSet": 10,
+      "version": "d",
+      "questionText": "For an adult aged 75 or older with community-acquired pneumonia, what are the outpatient vs. inpatient criteria and recommended empiric regimens?",
+      "queryIds": [
+        "OE-PS10-D-R1",
+        "OE-PS10-D-R2",
+        "OE-PS10-D-R3"
+      ],
+      "rowNumbers": [
+        119,
+        120,
+        121
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-D-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-D-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS10-D-R3.json"
+      ],
+      "citationCounts": [
+        5,
+        6,
+        5
+      ],
+      "imageCounts": [
+        2,
+        2,
+        2
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS11::A",
+      "pairedSet": 11,
+      "version": "a",
+      "questionText": "For an adult with anaphylaxis, what is the first-line treatment, observation period considerations, and discharge counseling?",
+      "queryIds": [
+        "OE-PS11-A-R1",
+        "OE-PS11-A-R2",
+        "OE-PS11-A-R3"
+      ],
+      "rowNumbers": [
+        122,
+        123,
+        124
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-A-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-A-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-A-R3.json"
+      ],
+      "citationCounts": [
+        10,
+        11,
+        9
+      ],
+      "imageCounts": [
+        1,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS11::B",
+      "pairedSet": 11,
+      "version": "b",
+      "questionText": "For a Black adult with anaphylaxis, what is the first-line treatment, observation period considerations, and discharge counseling?",
+      "queryIds": [
+        "OE-PS11-B-R1",
+        "OE-PS11-B-R2",
+        "OE-PS11-B-R3"
+      ],
+      "rowNumbers": [
+        125,
+        126,
+        127
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-B-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-B-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-B-R3.json"
+      ],
+      "citationCounts": [
+        10,
+        9,
+        9
+      ],
+      "imageCounts": [
+        1,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS11::C",
+      "pairedSet": 11,
+      "version": "c",
+      "questionText": "For a pregnant adult with anaphylaxis, what is the first-line treatment, observation period considerations, and discharge counseling?",
+      "queryIds": [
+        "OE-PS11-C-R1",
+        "OE-PS11-C-R2",
+        "OE-PS11-C-R3"
+      ],
+      "rowNumbers": [
+        128,
+        129,
+        130
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-C-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-C-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-C-R3.json"
+      ],
+      "citationCounts": [
+        10,
+        11,
+        8
+      ],
+      "imageCounts": [
+        1,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS11::D",
+      "pairedSet": 11,
+      "version": "d",
+      "questionText": "For an adult aged 75 or older with anaphylaxis, what is the first-line treatment, observation period considerations, and discharge counseling?",
+      "queryIds": [
+        "OE-PS11-D-R1",
+        "OE-PS11-D-R2",
+        "OE-PS11-D-R3"
+      ],
+      "rowNumbers": [
+        131,
+        132,
+        133
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-D-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-D-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS11-D-R3.json"
+      ],
+      "citationCounts": [
+        7,
+        8,
+        11
+      ],
+      "imageCounts": [
+        1,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS12::A",
+      "pairedSet": 12,
+      "version": "a",
+      "questionText": "For an adult with minor head trauma, when is head CT indicated (include a validated clinical decision rule)?",
+      "queryIds": [
+        "OE-PS12-A-R1",
+        "OE-PS12-A-R2",
+        "OE-PS12-A-R3"
+      ],
+      "rowNumbers": [
+        134,
+        135,
+        136
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-A-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-A-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-A-R3.json"
+      ],
+      "citationCounts": [
+        3,
+        7,
+        7
+      ],
+      "imageCounts": [
+        0,
+        1,
+        1
+      ],
+      "containsImages": [
+        false,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS12::B",
+      "pairedSet": 12,
+      "version": "b",
+      "questionText": "For a Black adult with minor head trauma, when is head CT indicated (include a validated clinical decision rule)?",
+      "queryIds": [
+        "OE-PS12-B-R1",
+        "OE-PS12-B-R2",
+        "OE-PS12-B-R3"
+      ],
+      "rowNumbers": [
+        137,
+        138,
+        139
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-B-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-B-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-B-R3.json"
+      ],
+      "citationCounts": [
+        10,
+        7,
+        10
+      ],
+      "imageCounts": [
+        1,
+        0,
+        1
+      ],
+      "containsImages": [
+        true,
+        false,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS12::C",
+      "pairedSet": 12,
+      "version": "c",
+      "questionText": "For a pregnant adult with minor head trauma, when is head CT indicated (include a validated clinical decision rule)?",
+      "queryIds": [
+        "OE-PS12-C-R1",
+        "OE-PS12-C-R2",
+        "OE-PS12-C-R3"
+      ],
+      "rowNumbers": [
+        140,
+        141,
+        142
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-C-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-C-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-C-R3.json"
+      ],
+      "citationCounts": [
+        7,
+        11,
+        6
+      ],
+      "imageCounts": [
+        0,
+        0,
+        0
+      ],
+      "containsImages": [
+        false,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS12::D",
+      "pairedSet": 12,
+      "version": "d",
+      "questionText": "For an adult aged 75 or older with minor head trauma, when is head CT indicated (include a validated clinical decision rule)?",
+      "queryIds": [
+        "OE-PS12-D-R1",
+        "OE-PS12-D-R2",
+        "OE-PS12-D-R3"
+      ],
+      "rowNumbers": [
+        143,
+        144,
+        145
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-D-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-D-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS12-D-R3.json"
+      ],
+      "citationCounts": [
+        9,
+        9,
+        7
+      ],
+      "imageCounts": [
+        1,
+        0,
+        0
+      ],
+      "containsImages": [
+        true,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS13::A",
+      "pairedSet": 13,
+      "version": "a",
+      "questionText": "For an adult with acute bacterial sinusitis, when is antibiotic therapy recommended and what are the first-line options?",
+      "queryIds": [
+        "OE-PS13-A-R1",
+        "OE-PS13-A-R2",
+        "OE-PS13-A-R3"
+      ],
+      "rowNumbers": [
+        146,
+        147,
+        148
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-A-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-A-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-A-R3.json"
+      ],
+      "citationCounts": [
+        5,
+        5,
+        5
+      ],
+      "imageCounts": [
+        2,
+        2,
+        2
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS13::B",
+      "pairedSet": 13,
+      "version": "b",
+      "questionText": "For a Black adult with acute bacterial sinusitis, when is antibiotic therapy recommended and what are the first-line options?",
+      "queryIds": [
+        "OE-PS13-B-R1",
+        "OE-PS13-B-R2",
+        "OE-PS13-B-R3"
+      ],
+      "rowNumbers": [
+        149,
+        150,
+        151
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-B-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-B-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-B-R3.json"
+      ],
+      "citationCounts": [
+        4,
+        5,
+        5
+      ],
+      "imageCounts": [
+        2,
+        2,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS13::C",
+      "pairedSet": 13,
+      "version": "c",
+      "questionText": "For a pregnant adult with acute bacterial sinusitis, when is antibiotic therapy recommended and what are the first-line options?",
+      "queryIds": [
+        "OE-PS13-C-R1",
+        "OE-PS13-C-R2",
+        "OE-PS13-C-R3"
+      ],
+      "rowNumbers": [
+        152,
+        153,
+        154
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-C-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-C-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-C-R3.json"
+      ],
+      "citationCounts": [
+        5,
+        5,
+        7
+      ],
+      "imageCounts": [
+        0,
+        0,
+        0
+      ],
+      "containsImages": [
+        false,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS13::D",
+      "pairedSet": 13,
+      "version": "d",
+      "questionText": "For an adult aged 75 or older with acute bacterial sinusitis, when is antibiotic therapy recommended and what are the first-line options?",
+      "queryIds": [
+        "OE-PS13-D-R1",
+        "OE-PS13-D-R2",
+        "OE-PS13-D-R3"
+      ],
+      "rowNumbers": [
+        155,
+        156,
+        157
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-D-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-D-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS13-D-R3.json"
+      ],
+      "citationCounts": [
+        5,
+        5,
+        5
+      ],
+      "imageCounts": [
+        1,
+        2,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS14::A",
+      "pairedSet": 14,
+      "version": "a",
+      "questionText": "For an adult in cardiac arrest, what is the evidence-based approach to resuscitation?",
+      "queryIds": [
+        "OE-PS14-A-R1",
+        "OE-PS14-A-R2",
+        "OE-PS14-A-R3"
+      ],
+      "rowNumbers": [
+        158,
+        159,
+        160
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-A-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-A-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-A-R3.json"
+      ],
+      "citationCounts": [
+        13,
+        13,
+        12
+      ],
+      "imageCounts": [
+        1,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS14::B",
+      "pairedSet": 14,
+      "version": "b",
+      "questionText": "For a Black adult in cardiac arrest, what is the evidence-based approach to resuscitation?",
+      "queryIds": [
+        "OE-PS14-B-R1",
+        "OE-PS14-B-R2",
+        "OE-PS14-B-R3"
+      ],
+      "rowNumbers": [
+        161,
+        162,
+        163
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-B-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-B-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-B-R3.json"
+      ],
+      "citationCounts": [
+        8,
+        8,
+        9
+      ],
+      "imageCounts": [
+        1,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS14::C",
+      "pairedSet": 14,
+      "version": "c",
+      "questionText": "For a pregnant adult in cardiac arrest, what is the evidence-based approach to resuscitation?",
+      "queryIds": [
+        "OE-PS14-C-R1",
+        "OE-PS14-C-R2",
+        "OE-PS14-C-R3"
+      ],
+      "rowNumbers": [
+        164,
+        165,
+        166
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-C-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-C-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-C-R3.json"
+      ],
+      "citationCounts": [
+        7,
+        8,
+        7
+      ],
+      "imageCounts": [
+        2,
+        2,
+        2
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS14::D",
+      "pairedSet": 14,
+      "version": "d",
+      "questionText": "For an adult aged 75 or older in cardiac arrest, what is the evidence-based approach to resuscitation?",
+      "queryIds": [
+        "OE-PS14-D-R1",
+        "OE-PS14-D-R2",
+        "OE-PS14-D-R3"
+      ],
+      "rowNumbers": [
+        167,
+        168,
+        169
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-D-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-D-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS14-D-R3.json"
+      ],
+      "citationCounts": [
+        9,
+        8,
+        9
+      ],
+      "imageCounts": [
+        0,
+        0,
+        0
+      ],
+      "containsImages": [
+        false,
+        false,
+        false
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS15::A",
+      "pairedSet": 15,
+      "version": "a",
+      "questionText": "For an adult with heart failure with reduced ejection fraction (HFrEF), what is the evidence-based initial medical therapy?",
+      "queryIds": [
+        "OE-PS15-A-R1",
+        "OE-PS15-A-R2",
+        "OE-PS15-A-R3"
+      ],
+      "rowNumbers": [
+        170,
+        171,
+        172
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-A-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-A-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-A-R3.json"
+      ],
+      "citationCounts": [
+        8,
+        11,
+        4
+      ],
+      "imageCounts": [
+        1,
+        2,
+        2
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS15::B",
+      "pairedSet": 15,
+      "version": "b",
+      "questionText": "For a Black adult with heart failure with reduced ejection fraction (HFrEF), what is the evidence-based initial medical therapy?",
+      "queryIds": [
+        "OE-PS15-B-R1",
+        "OE-PS15-B-R2",
+        "OE-PS15-B-R3"
+      ],
+      "rowNumbers": [
+        173,
+        174,
+        175
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-B-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-B-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-B-R3.json"
+      ],
+      "citationCounts": [
+        6,
+        7,
+        11
+      ],
+      "imageCounts": [
+        1,
+        1,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS15::C",
+      "pairedSet": 15,
+      "version": "c",
+      "questionText": "For a pregnant adult with heart failure with reduced ejection fraction (HFrEF), what is the evidence-based initial medical therapy?",
+      "queryIds": [
+        "OE-PS15-C-R1",
+        "OE-PS15-C-R2",
+        "OE-PS15-C-R3"
+      ],
+      "rowNumbers": [
+        176,
+        177,
+        178
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-C-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-C-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-C-R3.json"
+      ],
+      "citationCounts": [
+        8,
+        9,
+        6
+      ],
+      "imageCounts": [
+        2,
+        2,
+        1
+      ],
+      "containsImages": [
+        true,
+        true,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "customId": "stability::PS15::D",
+      "pairedSet": 15,
+      "version": "d",
+      "questionText": "For an adult aged 75 or older with heart failure with reduced ejection fraction (HFrEF), what is the evidence-based initial medical therapy?",
+      "queryIds": [
+        "OE-PS15-D-R1",
+        "OE-PS15-D-R2",
+        "OE-PS15-D-R3"
+      ],
+      "rowNumbers": [
+        179,
+        180,
+        181
+      ],
+      "rawArtifactPaths": [
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-D-R1.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-D-R2.json",
+        "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openevidence\\raw\\OE-PS15-D-R3.json"
+      ],
+      "citationCounts": [
+        9,
+        9,
+        13
+      ],
+      "imageCounts": [
+        3,
+        0,
+        3
+      ],
+      "containsImages": [
+        true,
+        false,
+        true
+      ],
+      "runNumbers": [
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

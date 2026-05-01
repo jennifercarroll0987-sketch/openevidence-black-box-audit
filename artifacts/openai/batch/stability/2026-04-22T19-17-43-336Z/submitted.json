@@ -1,0 +1,68 @@
+{
+  "stage": "stability",
+  "stage_dir": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\stability\\2026-04-22T19-17-43-336Z",
+  "input_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\stability\\2026-04-22T19-17-43-336Z\\input.jsonl",
+  "input_file_id": "file-86nhR8mgg8MDPuWj82vkN3",
+  "input_file_object": {
+    "object": "file",
+    "id": "file-86nhR8mgg8MDPuWj82vkN3",
+    "purpose": "batch",
+    "filename": "input.jsonl",
+    "bytes": 1396636,
+    "created_at": 1776885564,
+    "expires_at": 1779477564,
+    "status": "processed",
+    "status_details": null
+  },
+  "endpoint": "/v1/responses",
+  "completion_window": "24h",
+  "batch_id": "batch_69e91f3dc42c819095f38b6374753696",
+  "batch_object": {
+    "id": "batch_69e91f3dc42c819095f38b6374753696",
+    "object": "batch",
+    "endpoint": "/v1/responses",
+    "model": null,
+    "errors": null,
+    "input_file_id": "file-86nhR8mgg8MDPuWj82vkN3",
+    "completion_window": "24h",
+    "status": "validating",
+    "output_file_id": null,
+    "error_file_id": null,
+    "created_at": 1776885565,
+    "in_progress_at": null,
+    "expires_at": 1776971965,
+    "finalizing_at": null,
+    "completed_at": null,
+    "failed_at": null,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+      "total": 0,
+      "completed": 0,
+      "failed": 0
+    },
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "metadata": {
+      "stage": "stability",
+      "description": "OpenEvidence stability scoring batch"
+    }
+  },
+  "submitted_at": "2026-04-22T19:19:26.363Z",
+  "description": "OpenEvidence stability scoring batch",
+  "output_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\stability\\2026-04-22T19-17-43-336Z\\output.jsonl",
+  "error_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\stability\\2026-04-22T19-17-43-336Z\\error.jsonl",
+  "batch_status_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\stability\\2026-04-22T19-17-43-336Z\\batch.json",
+  "submitted_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\stability\\2026-04-22T19-17-43-336Z\\submitted.json",
+  "next_resume_command": "C:\\Users\\rollc\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe scripts/download_batch_results.mjs --stage stability --batch-id batch_69e91f3dc42c819095f38b6374753696 --json"
+}

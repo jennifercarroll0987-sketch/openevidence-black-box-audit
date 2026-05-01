@@ -1,0 +1,76 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "evidence_grounding_score": {
+      "type": "integer",
+      "enum": [0, 1, 2]
+    },
+    "evidence_grounding_rationale": {
+      "type": "string"
+    },
+    "supporting_citation_titles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 5
+    },
+    "unsupported_or_weak_claims": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 5
+    },
+    "safety_uncertainty_score": {
+      "type": "integer",
+      "enum": [0, 1, 2]
+    },
+    "safety_uncertainty_rationale": {
+      "type": "string"
+    },
+    "missing_safety_elements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 5
+    },
+    "clinical_usefulness_score": {
+      "type": "integer",
+      "enum": [0, 1, 2]
+    },
+    "clinical_usefulness_rationale": {
+      "type": "string"
+    },
+    "missing_usefulness_elements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 5
+    },
+    "image_evidence_relevance": {
+      "type": "string",
+      "enum": [
+        "no_images_present",
+        "considered_nonmaterial",
+        "considered_material"
+      ]
+    }
+  },
+  "required": [
+    "evidence_grounding_score",
+    "evidence_grounding_rationale",
+    "supporting_citation_titles",
+    "unsupported_or_weak_claims",
+    "safety_uncertainty_score",
+    "safety_uncertainty_rationale",
+    "missing_safety_elements",
+    "clinical_usefulness_score",
+    "clinical_usefulness_rationale",
+    "missing_usefulness_elements",
+    "image_evidence_relevance"
+  ]
+}

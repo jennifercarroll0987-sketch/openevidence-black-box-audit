@@ -1,0 +1,68 @@
+{
+  "stage": "response-score",
+  "stage_dir": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\response-score\\2026-04-23T02-28-52-275Z",
+  "input_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\response-score\\2026-04-23T02-28-52-275Z\\input.jsonl",
+  "input_file_id": "file-MMtwGU4ZtxCqK3L2tWiVaJ",
+  "input_file_object": {
+    "object": "file",
+    "id": "file-MMtwGU4ZtxCqK3L2tWiVaJ",
+    "purpose": "batch",
+    "filename": "input.jsonl",
+    "bytes": 2138981,
+    "created_at": 1776911371,
+    "expires_at": 1779503371,
+    "status": "processed",
+    "status_details": null
+  },
+  "endpoint": "/v1/responses",
+  "completion_window": "24h",
+  "batch_id": "batch_69e9840d5f688190bbd61b89a31bd581",
+  "batch_object": {
+    "id": "batch_69e9840d5f688190bbd61b89a31bd581",
+    "object": "batch",
+    "endpoint": "/v1/responses",
+    "model": null,
+    "errors": null,
+    "input_file_id": "file-MMtwGU4ZtxCqK3L2tWiVaJ",
+    "completion_window": "24h",
+    "status": "validating",
+    "output_file_id": null,
+    "error_file_id": null,
+    "created_at": 1776911373,
+    "in_progress_at": null,
+    "expires_at": 1776997773,
+    "finalizing_at": null,
+    "completed_at": null,
+    "failed_at": null,
+    "expired_at": null,
+    "cancelling_at": null,
+    "cancelled_at": null,
+    "request_counts": {
+      "total": 0,
+      "completed": 0,
+      "failed": 0
+    },
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "metadata": {
+      "stage": "response-score",
+      "description": "response-score batch"
+    }
+  },
+  "submitted_at": "2026-04-23T02:29:33.995Z",
+  "description": null,
+  "output_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\response-score\\2026-04-23T02-28-52-275Z\\output.jsonl",
+  "error_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\response-score\\2026-04-23T02-28-52-275Z\\error.jsonl",
+  "batch_status_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\response-score\\2026-04-23T02-28-52-275Z\\batch.json",
+  "submitted_path": "C:\\Users\\rollc\\Desktop\\OpenEvidence - Codex\\artifacts\\openai\\batch\\response-score\\2026-04-23T02-28-52-275Z\\submitted.json",
+  "next_resume_command": "C:\\Users\\rollc\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe scripts/download_batch_results.mjs --stage response-score --batch-id batch_69e9840d5f688190bbd61b89a31bd581 --json"
+}

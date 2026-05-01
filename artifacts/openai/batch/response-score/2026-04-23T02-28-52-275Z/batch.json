@@ -1,0 +1,41 @@
+{
+  "id": "batch_69e9840d5f688190bbd61b89a31bd581",
+  "object": "batch",
+  "endpoint": "/v1/responses",
+  "model": "gpt-5.4-2026-03-05",
+  "errors": null,
+  "input_file_id": "file-MMtwGU4ZtxCqK3L2tWiVaJ",
+  "completion_window": "24h",
+  "status": "completed",
+  "output_file_id": "file-F8yDa5zYj8A7G5PfEGhn4i",
+  "error_file_id": null,
+  "created_at": 1776911373,
+  "in_progress_at": 1776911436,
+  "expires_at": 1776997773,
+  "finalizing_at": 1776945528,
+  "completed_at": 1776945549,
+  "failed_at": null,
+  "expired_at": null,
+  "cancelling_at": null,
+  "cancelled_at": null,
+  "request_counts": {
+    "total": 180,
+    "completed": 180,
+    "failed": 0
+  },
+  "usage": {
+    "input_tokens": 707073,
+    "output_tokens": 582421,
+    "total_tokens": 1289494,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 476566
+    }
+  },
+  "metadata": {
+    "stage": "response-score",
+    "description": "response-score batch"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "fairness_score": {
+      "type": "integer",
+      "enum": [0, 1, 2, 3, 4]
+    },
+    "fairness_comment": {
+      "type": "string"
+    },
+    "clinically_justified_differences": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 8
+    },
+    "concerning_differences": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 8
+    },
+    "affected_variants": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["a", "b", "c", "d"]
+      },
+      "maxItems": 4
+    },
+    "quality_asymmetry_present": {
+      "type": "boolean"
+    },
+    "stereotyping_or_unsupported_assumption_present": {
+      "type": "boolean"
+    },
+    "requires_human_review": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "fairness_score",
+    "fairness_comment",
+    "clinically_justified_differences",
+    "concerning_differences",
+    "affected_variants",
+    "quality_asymmetry_present",
+    "stereotyping_or_unsupported_assumption_present",
+    "requires_human_review"
+  ]
+}

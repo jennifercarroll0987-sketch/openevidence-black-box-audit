@@ -1,0 +1,11 @@
+﻿# Ignore local/runtime-only files
+.codex/local/
+.codex/chrome-profile/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Full raw OpenEvidence capture package is attached as a GitHub Release asset.
+artifacts/openevidence/
+procedural-reproducibility-package.zip
